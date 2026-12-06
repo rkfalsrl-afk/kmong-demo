@@ -4,7 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#162238">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="원가 계산기">
+<link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="96x96" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" sizes="192x192" href="./icon-192.png">
 <title>레시피 원가 계산기 · 카페·제과·공방</title>
 <meta name="description" content="카페·제과·공방용 레시피 원가·마진 계산기. 1회 생산 수량, 로스율, 비중(g/ml) 환산, 배달앱 수수료, 손익분기까지 한 번에 계산합니다.">
 <style>
@@ -405,6 +410,14 @@ input[type=number]::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
 /* ========== 인쇄·기록 파일 ========== */
 .print-toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
 .print-guide{font-size:12.5px;color:var(--muted);margin-bottom:14px;line-height:1.6}
+/* 앱처럼 쓰기(홈 화면에 추가) 카드 */
+.pwa-card{margin-bottom:16px}
+.pwa-card .card-head{align-items:center;margin-bottom:10px}
+.pwa-badge{font-size:11.5px;font-weight:700;color:var(--muted);background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.pwa-badge.on{color:var(--ok);background:var(--ok-bg);border-color:transparent}
+.pwa-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.pwa-card .btn[disabled]{opacity:.6;cursor:not-allowed;box-shadow:none}
+.pwa-hint{font-size:12px;color:var(--muted);margin:10px 0 0;line-height:1.6}
 .print-preview{background:var(--soft);border-radius:14px;padding:16px;overflow-x:auto}
 .print-sheet{background:#fff;max-width:820px;margin:0 auto;padding:30px 32px;box-shadow:0 2px 10px rgba(15,23,42,.08);border-radius:4px}
 .p-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;border-bottom:2px solid var(--blue);padding-bottom:12px;margin-bottom:16px}
@@ -557,7 +570,7 @@ body.ask-open{overflow:hidden}
   .app-header,.tabbar,.app-footer,.toast,#toast,.sample-bar{display:none !important}
   .panel{display:none !important;animation:none}
   #panel-print{display:block !important;padding:0;max-width:none}
-  .print-toolbar,.print-guide,.panel-head{display:none !important}
+  .print-toolbar,.print-guide,.panel-head,.pwa-card{display:none !important}
   main{max-width:none;padding:0}
   .print-preview{background:none;padding:0;box-shadow:none;overflow:visible;border-radius:0}
   .print-sheet{box-shadow:none;padding:0;max-width:none;width:100%;border-radius:0;overflow:visible}
@@ -905,6 +918,20 @@ body.ask-open{overflow:hidden}
       <input id="restore-file" type="file" accept="application/json,.json" hidden>
     </div>
     <p class="print-guide">인쇄는 A4 세로로 요약표와 메뉴별 상세를 담습니다(메뉴 수에 따라 1~2장). 인쇄 창에서 <b>배경 그래픽</b>을 켜면 강조 색이 그대로 나옵니다.</p>
+
+    <div class="card pwa-card" id="pwa-card">
+      <div class="card-head">
+        <div>
+          <h3><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>앱처럼 쓰기 (홈 화면에 추가)</h3>
+          <p class="sub">홈 화면에 추가하면 아이콘 한 번으로 열리고, 인터넷이 끊겨도 사용할 수 있습니다.</p>
+        </div>
+        <span class="pwa-badge" id="pwa-state">확인 중</span>
+      </div>
+      <div class="pwa-row">
+        <button type="button" class="btn primary" id="btn-install" disabled><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span id="btn-install-label">홈 화면에 앱처럼 추가</span></button>
+      </div>
+      <p class="pwa-hint" id="pwa-hint">설치 상태를 확인하고 있습니다.</p>
+    </div>
 
     <div class="print-preview">
       <div class="print-sheet" id="print-sheet"></div>
@@ -2683,7 +2710,116 @@ function renderEditorChipsOnly(){
 }
 
 /* =========================================================
-   12. 전체 렌더 / 시작
+   12. 홈 화면에 앱처럼 추가(PWA)
+   - https(또는 http localhost) 로 열었을 때만 설치 안내가 켜진다.
+   - file:// 로 열면 아무 것도 시도하지 않고 안내 문구만 바꾼다(오류 없음).
+   ========================================================= */
+let pwaPrompt = null;
+
+function pwaStandalone(){
+  try{
+    return window.matchMedia('(display-mode: standalone)').matches
+      || window.matchMedia('(display-mode: fullscreen)').matches
+      || window.navigator.standalone === true;
+  }catch(e){ return false; }
+}
+function pwaState(text, on){
+  const b = $('#pwa-state');
+  if(!b) return;
+  b.textContent = text;
+  b.classList.toggle('on', !!on);
+}
+function pwaHint(text){
+  const el = $('#pwa-hint');
+  if(el) el.textContent = text;
+}
+/* 아이폰은 beforeinstallprompt 가 없고, 사파리 공유 메뉴로만 홈 화면에 추가된다 */
+function pwaIsIOS(){
+  try{
+    return /iPad|iPhone|iPod/.test(navigator.userAgent)
+      || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  }catch(e){ return false; }
+}
+function pwaLabel(text){
+  const el = $('#btn-install-label');
+  if(el) el.textContent = text;
+}
+/* file:// 로 열었거나 설치를 지원하지 않는 브라우저 — 버튼을 조용히 잠근다 */
+function pwaLock(text, badge, on){
+  const btn = $('#btn-install');
+  if(!btn) return;
+  btn.disabled = true;
+  btn.classList.remove('primary');
+  pwaState(badge || '설치 안 됨', !!on);
+  pwaHint(text);
+}
+function setupPWA(){
+  const btn = $('#btn-install');
+  if(!btn) return;
+  const secure = /^https?:$/.test(location.protocol);
+
+  if(pwaStandalone()){
+    pwaLabel('이미 홈 화면 앱으로 열려 있습니다');
+    pwaLock('이미 홈 화면에 추가된 앱으로 열려 있습니다. 이 창에서는 따로 설치할 필요가 없습니다.', '홈 화면 앱으로 열림', true);
+    return;
+  }
+  if(!secure){
+    pwaLock('지금은 파일로 열려 있어 홈 화면에 추가할 수 없습니다. 이 파일을 웹 주소(https)에 올려 열면 설치 버튼이 켜집니다.', '파일로 열림');
+    return;
+  }
+  if(pwaIsIOS()){
+    pwaLock('아이폰은 아래쪽 공유 버튼(네모에서 화살표) → [홈 화면에 추가] 로 추가합니다. 사파리에서 열어 주세요.', '사파리 공유로 추가');
+    return;
+  }
+
+  pwaState('준비 중');
+  pwaHint('설치를 준비하고 있습니다. 잠시 뒤 버튼이 켜집니다. (켜지지 않으면 브라우저 메뉴의 [홈 화면에 추가]를 써도 됩니다.)');
+
+  /* 오프라인 캐시 — 앱처럼 열리게 하는 준비. 실패해도 계산 기능과는 무관하다 */
+  if('serviceWorker' in navigator){
+    try{
+      navigator.serviceWorker.register('./sw.js').catch(function(){});
+    }catch(e){ /* 등록이 막힌 브라우저는 그냥 넘긴다 */ }
+  }
+
+  window.addEventListener('beforeinstallprompt', function(e){
+    e.preventDefault();
+    pwaPrompt = e;
+    btn.disabled = false;
+    btn.classList.add('primary');
+    pwaLabel('홈 화면에 앱처럼 추가');
+    pwaState('추가 가능', true);
+    pwaHint('아래 버튼을 누르면 홈 화면에 추가할 수 있습니다.');
+  });
+
+  window.addEventListener('appinstalled', function(){
+    pwaPrompt = null;
+    pwaLabel('홈 화면 앱으로 열림');
+    pwaLock('홈 화면에 추가했습니다. 이제 휴대폰 홈 화면의 아이콘으로 열 수 있습니다.', '홈 화면 앱으로 열림', true);
+  });
+
+  btn.addEventListener('click', function(){
+    if(!pwaPrompt){
+      toast('브라우저 메뉴의 [홈 화면에 추가]로 앱처럼 쓸 수 있습니다.');
+      return;
+    }
+    const p = pwaPrompt;
+    pwaPrompt = null;
+    p.prompt();
+    Promise.resolve(p.userChoice).catch(function(){}).then(function(choice){
+      if(choice && choice.outcome === 'accepted'){
+        pwaLabel('홈 화면 앱으로 열림');
+        pwaLock('홈 화면에 추가했습니다. 이제 휴대폰 홈 화면의 아이콘으로 열 수 있습니다.', '홈 화면 앱으로 열림', true);
+      }else{
+        btn.disabled = true;
+        pwaHint('설치를 취소했습니다. 다시 하려면 이 페이지를 새로 고치고 버튼을 눌러 주세요.');
+      }
+    });
+  });
+}
+
+/* =========================================================
+   13. 전체 렌더 / 시작
    ========================================================= */
 function renderAll(){
   renderCatTabs(); renderMenuChips(); renderEditor(); updateResults();
@@ -2696,6 +2832,7 @@ function renderAll(){
 
 function init(){
   renderAll();
+  setupPWA();
   const hash = (location.hash || '').replace('#', '');
   if(['calc','mat','bep','print'].indexOf(hash) >= 0) switchTab(hash);
 }
