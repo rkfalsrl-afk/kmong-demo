@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>앱 체험 데모 — 원가 계산기 · 설비 수리이력</title>
+<style>
+  :root { --navy:#162238; --blue:#2F6BE8; --line:#e3e8f0; --bg:#f5f7fb; --ink:#1d2433; --muted:#66708a; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+         line-height:1.55; }
+  .wrap { max-width: 640px; margin:0 auto; padding: 28px 18px 48px; }
+  header { margin-bottom: 22px; }
+  h1 { font-size: 20px; margin:0 0 6px; letter-spacing:-.2px; }
+  header p { margin:0; color:var(--muted); font-size: 14px; }
+  ul { list-style:none; margin:0; padding:0; display:grid; gap:12px; }
+  li a { display:block; background:#fff; border:1px solid var(--line); border-radius:14px;
+         padding:16px 18px; text-decoration:none; color:inherit;
+         box-shadow: 0 1px 2px rgba(22,34,56,.04); }
+  li a:active { background:#f0f4ff; }
+  .name { display:block; font-size:16px; font-weight:700; color:var(--navy); }
+  .desc { display:block; font-size:13px; color:var(--muted); margin-top:3px; }
+  .go { float:right; color:var(--blue); font-weight:700; margin-top:-22px; }
+  footer { margin-top: 26px; font-size:12.5px; color:var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>앱 체험 데모</h1>
+    <p>설치 없이 브라우저에서 바로 열어 볼 수 있습니다. 모든 데이터는 예시(샘플)입니다.</p>
+  </header>
+  <ul>
+    <li><a href="cost-calc/">
+      <span class="name">원가 계산기 데모</span>
+      <span class="desc">메뉴 원가·원가율·마진·손익분기·배달앱 수수료 계산</span>
+      <span class="go">열기 &rsaquo;</span>
+    </a></li>
+    <li><a href="repair-standard/">
+      <span class="name">설비 수리이력 (단독형)</span>
+      <span class="desc">고장 접수·수리 이력·사진·수리보고서 인쇄 — 이 기기에만 저장</span>
+      <span class="go">열기 &rsaquo;</span>
+    </a></li>
+    <li><a href="repair-deluxe/">
+      <span class="name">설비 수리이력 (팀 공유형)</span>
+      <span class="desc">단독형 기능 + 구글 시트 연결로 팀이 같은 기록 공유</span>
+      <span class="go">열기 &rsaquo;</span>
+    </a></li>
+  </ul>
+  <footer>데모에서 입력한 내용은 서버로 전송되지 않고 사용 중인 브라우저에만 저장됩니다.</footer>
+</div>
+</body>
+</html>
