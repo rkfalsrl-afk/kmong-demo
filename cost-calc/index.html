@@ -1,0 +1,2706 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#162238">
+<link rel="icon" type="image/png" sizes="96x96" href="data:image/png;base64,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">
+<title>레시피 원가 계산기 · 카페·제과·공방</title>
+<meta name="description" content="카페·제과·공방용 레시피 원가·마진 계산기. 1회 생산 수량, 로스율, 비중(g/ml) 환산, 배달앱 수수료, 손익분기까지 한 번에 계산합니다.">
+<style>
+/* ========== 기본 ========== */
+/* 소프트 스마트 팩토리 프로(v2.4) 토큰 — 슬레이트 네이비 바 + 밝은 회청색 바탕 + 둥근 흰 카드 */
+:root{
+  --navy:#162238; --navy-2:#1a2637; --navy-3:#1e2f4d; --navy-4:#22304a;
+  --blue:#2e63e6; --blue-dark:#2554c9; --blue-50:#e8f0fe; --blue-100:#dbe7fd; --blue-200:#c6d8fa;
+  --cyan:#22d3ee; --cyan-ink:#0e7490;
+  --ink:#0f172a; --ink-2:#1e293b; --muted:#64748b; --muted-2:#94a3b8;
+  --line:#e8edf5; --line-2:#dfe6f0; --soft:#f1f5fa; --soft-2:#f8fafd;
+  --page:#f2f5f9;
+  --ok:#0b7a55; --ok-bg:#e7f7f0; --warn:#96601a; --warn-bg:#fdf3e2; --bad:#d92d20; --bad-bg:#fdeded;
+  --warm:#9a4a10; --warm-bg:#fdf0e4;
+  --radius:16px; --radius-sm:12px;
+  --shadow:0 2px 10px rgba(15,23,42,.05), 0 1px 2px rgba(15,23,42,.03);
+  --shadow-sm:0 1px 3px rgba(15,23,42,.04);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Segoe UI",Roboto,sans-serif;
+  background:var(--page);color:var(--ink);font-size:15px;line-height:1.5;
+  -webkit-text-size-adjust:100%;word-break:keep-all;
+}
+h1,h2,h3,h4,p{margin:0}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+input,select{font:inherit;color:inherit}
+[hidden]{display:none !important}
+::selection{background:var(--blue-100)}
+
+/* ========== 아이콘 (선형 SVG · Lucide 스타일) ========== */
+.svg-sprite{position:absolute;width:0;height:0;overflow:hidden}
+.ico{width:16px;height:16px;flex:none;display:inline-block;vertical-align:-3px;pointer-events:none}
+.ico-sm{width:14px;height:14px;vertical-align:-2px}
+.ico-lg{width:18px;height:18px;vertical-align:-4px}
+.ico-head{color:var(--blue)}
+.ico-head.ink{color:var(--ink-2)}
+.card-head h3 > .ico{margin-right:7px;vertical-align:-2px}
+.section-head h3 > .ico{margin-right:5px;vertical-align:-2px}
+.tab-ico{display:inline-flex;align-items:center;margin-right:6px;vertical-align:-3px}
+.chip .ico{opacity:.92}
+.chip.on .ico{opacity:1}
+.icon-btn .ico{width:15px;height:15px;vertical-align:0}
+.btn .ico{vertical-align:-3px}
+.mat-cat-toggle .ico,.cmp-name .ico{vertical-align:-2px;margin-right:1px}
+.mc-add-ico{width:15px;height:15px;vertical-align:-2px}
+
+/* ========== 상단 바 (슬레이트 네이비) ========== */
+.app-header{
+  position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;
+  gap:10px;flex-wrap:wrap;padding:11px 20px 12px;padding-top:calc(11px + env(safe-area-inset-top));
+  background:
+    radial-gradient(120% 90% at 20% 0%,rgba(99,140,250,.18) 0%,rgba(99,140,250,0) 62%),
+    linear-gradient(160deg,#162238 0%,#1a2637 52%,#1e2f4d 100%);
+  border-bottom:1px solid rgba(255,255,255,.07);color:#e6edf7;
+  box-shadow:0 10px 26px -20px rgba(15,23,42,.6);
+}
+.brand{display:flex;align-items:center;gap:11px;min-width:0}
+.brand-badge{
+  width:40px;height:40px;flex:none;border-radius:13px;background:#fff;padding:3px;
+  display:grid;place-items:center;
+  box-shadow:0 6px 16px -10px rgba(0,0,0,.75),inset 0 0 0 1px rgba(255,255,255,.6);
+}
+.brand-mark{width:34px;height:34px;border-radius:10px;display:block;object-fit:cover}
+.brand h1{font-size:17px;font-weight:800;letter-spacing:-.025em;line-height:1.28;color:#fff}
+.brand p{font-size:11.5px;font-weight:700;color:#a7b6cb;margin-top:1px;display:flex;align-items:center;gap:5px}
+.brand p .ico{width:13px;height:13px;color:#7fe7f6;stroke-width:1.9}
+.save-badge{
+  display:inline-flex;align-items:center;gap:5px;
+  font-size:11.5px;font-weight:800;color:#93ebc7;background:rgba(52,211,153,.16);
+  border:1px solid rgba(52,211,153,.26);padding:5px 11px;border-radius:999px;white-space:nowrap;transition:.2s;
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+}
+.save-badge .ico{width:12px;height:12px;stroke-width:2.2}
+.save-badge.flash{background:rgba(52,211,153,.32);border-color:rgba(52,211,153,.48);color:#d7fcee;transform:scale(1.03)}
+
+/* ========== 예시(샘플) 메뉴 안내 바 — 상단 제목 아래 한 줄 ========== */
+.sample-bar{
+  display:flex;align-items:center;gap:9px;flex-wrap:wrap;
+  padding:8px 20px;background:linear-gradient(180deg,#f5f9ff 0%,#e9f1fe 100%);
+  border-bottom:1px solid #d8e5fb;color:#1e3a8a;font-size:12.5px;letter-spacing:-.01em;
+}
+.sample-bar .sb-ico{display:inline-flex;flex:none;color:var(--blue)}
+.sample-bar .sb-ico .ico{width:15px;height:15px;vertical-align:0}
+.sample-bar p{flex:1 1 220px;min-width:0;font-weight:700;color:#1f3f8a}
+.sample-bar .sb-actions{display:flex;align-items:center;gap:6px;margin-left:auto}
+.sb-btn{display:inline-flex;align-items:center;justify-content:center;gap:4px;border-radius:999px;font-size:12px;font-weight:800;padding:5px 11px;white-space:nowrap;transition:.15s}
+.sb-btn.clear{background:var(--blue);color:#fff;box-shadow:0 5px 12px -8px rgba(46,99,230,.95)}
+.sb-btn.clear:hover{background:var(--blue-dark)}
+.sb-btn.clear:active{transform:translateY(1px)}
+.sb-btn.close{width:26px;height:26px;padding:0;color:#5b6b86;background:#fff;border:1px solid #d8e5fb;box-shadow:var(--shadow-sm)}
+.sb-btn.close:hover{background:#eef4ff;color:var(--ink)}
+.sb-btn.close .ico{width:13px;height:13px;vertical-align:0}
+@media(max-width:520px){
+  .sample-bar{padding:8px 14px;gap:5px 7px}
+  .sample-bar p{flex:1 1 0;font-size:12px;line-height:1.45}
+  .sample-bar .sb-actions{flex:0 0 100%;justify-content:flex-end;margin-left:0}
+}
+
+/* ========== 탭 (네이비 바 2번째 줄) ========== */
+.tabbar{
+  position:relative;display:flex;gap:6px;padding:8px 16px;background:linear-gradient(180deg,#1b2942 0%,#162238 100%);
+  border-bottom:1px solid rgba(255,255,255,.06);overflow-x:auto;scrollbar-width:none;
+}
+.tabbar::after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:2px;
+  background:linear-gradient(90deg,rgba(34,211,238,.62) 0%,rgba(96,140,250,.52) 46%,rgba(96,140,250,0) 100%);
+}
+.tabbar::-webkit-scrollbar{display:none}
+.tab{
+  flex:none;display:inline-flex;align-items:center;padding:9px 15px;border-radius:999px;
+  font-size:13.5px;font-weight:800;color:#a7b6cb;border:1px solid transparent;white-space:nowrap;transition:.15s;
+}
+.tab .tab-ico{color:#8ea3bf;transition:.15s}
+.tab:hover{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.1)}
+.tab.active{background:#fff;color:var(--navy);border-color:#fff;box-shadow:0 8px 18px -14px rgba(0,0,0,.85)}
+.tab.active .tab-ico{color:var(--blue)}
+
+/* ========== 패널 ========== */
+main{max-width:1180px;margin:0 auto;padding:20px 16px 64px}
+.panel{display:none}
+.panel.active{display:block;animation:fade .18s ease-out}
+@keyframes fade{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:none}}
+.panel-head{margin-bottom:14px}
+.panel-head h2{font-size:21px;font-weight:800;letter-spacing:-.03em;color:var(--navy)}
+.panel-head p{font-size:13.5px;color:var(--muted);margin-top:3px}
+
+/* ========== 카드 ========== */
+.card{background:#fff;border:1px solid rgba(15,23,42,.045);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow)}
+.card + .card{margin-top:14px}
+.card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.card-head h3{font-size:16px;font-weight:800;letter-spacing:-.02em;color:var(--navy)}
+.card-head .sub{font-size:12.5px;color:var(--muted);margin-top:2px}
+
+/* ========== 칩 ========== */
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{
+  display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:0 13px;border:1px solid var(--line);
+  border-radius:999px;background:#fff;font-size:13px;font-weight:800;color:#52627a;
+  white-space:nowrap;transition:.13s;line-height:1.2;box-shadow:var(--shadow-sm);
+}
+.chip:hover{border-color:#cddcf3;background:var(--soft-2);color:var(--navy)}
+.chip.on{background:linear-gradient(180deg,#22304a,#162238);border-color:transparent;color:#fff;box-shadow:0 6px 14px -10px rgba(15,23,42,.7)}
+.chip.on:hover{background:linear-gradient(180deg,#22304a,#162238);border-color:transparent;color:#fff}
+.chip .count{font-size:11px;font-weight:800;opacity:.75}
+.chip.tiny{min-height:30px;padding:0 11px;font-size:11.5px;min-width:38px;justify-content:center}
+.chip.on .count{opacity:.85}
+/* 재료 추가 칩은 컴팩트하게 */
+.mat-chip{min-height:0 !important}
+.chip:disabled{opacity:.55;cursor:default}
+
+/* ========== 입력 ========== */
+.input, input[type=number], input[type=text], input[type=search], select{
+  width:100%;min-width:0;border:1px solid var(--line-2);border-radius:11px;background:#fff;
+  padding:9px 11px;font-size:15px;line-height:1.3;transition:.13s;box-shadow:var(--shadow-sm);
+}
+.input:focus, input:focus, select:focus{
+  outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(46,99,230,.14);
+}
+input[type=number]{-moz-appearance:textfield}
+input[type=number]::-webkit-outer-spin-button,
+input[type=number]::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.field > label, .field > span{font-size:12px;font-weight:700;color:var(--muted)}
+.unit-input{display:flex;align-items:center;border:1px solid var(--line-2);border-radius:10px;background:#fff;padding-right:10px;transition:.13s}
+.unit-input:focus-within{border-color:var(--blue);box-shadow:0 0 0 3px rgba(37,99,235,.14)}
+.unit-input input{border:0 !important;box-shadow:none !important;padding:9px 11px;font-weight:700}
+.unit-input em{font-style:normal;font-size:12.5px;font-weight:700;color:var(--muted);white-space:nowrap}
+.unit-input.big input{font-size:20px;font-weight:800;color:var(--blue-dark)}
+.hint{font-size:12px;color:var(--muted);line-height:1.5}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:42px;padding:0 16px;
+  border-radius:12px;font-size:14px;font-weight:800;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  transition:.13s;white-space:nowrap;box-shadow:var(--shadow-sm);
+}
+.btn:hover{background:var(--soft)}
+.btn.primary{background:linear-gradient(180deg,#3b7bf5,#2e63e6);border-color:transparent;color:#fff;box-shadow:0 8px 18px -12px rgba(59,123,245,.85)}
+.btn.primary:hover{background:linear-gradient(180deg,#2e63e6,#2554c9);border-color:transparent}
+.btn.ghost{background:#fff}
+.btn.danger{background:linear-gradient(180deg,#e5534b,#d92d20);border-color:transparent;color:#fff;box-shadow:0 8px 18px -12px rgba(217,45,32,.9)}
+.btn.danger:hover{background:linear-gradient(180deg,#d92d20,#b42318);border-color:transparent}
+.btn.small{min-height:34px;padding:0 12px;font-size:13px;border-radius:10px}
+.link-btn{font-size:11.5px;font-weight:700;color:var(--blue);text-decoration:underline;text-underline-offset:2px;margin-top:2px;align-self:flex-start}
+.icon-btn{
+  width:32px;height:32px;flex:none;border-radius:10px;display:grid;place-items:center;
+  border:1px solid var(--line);background:#fff;color:var(--muted);font-size:14px;transition:.13s;
+}
+.icon-btn:hover{background:var(--soft);color:var(--navy)}
+.icon-btn.danger:hover{background:var(--bad-bg);border-color:#f6d9d9;color:var(--bad)}
+
+/* ========== 메뉴 고르기 ========== */
+.cat-bar{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.cat-tabs{display:flex;gap:7px;overflow-x:auto;padding-bottom:2px;margin-bottom:10px;scrollbar-width:none}
+.cat-tabs::-webkit-scrollbar{display:none}
+.cat-bar .cat-tabs{flex:1 1 auto;min-width:0;margin-bottom:0}
+.cat-manage{
+  flex:none;display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:0 12px;border-radius:999px;
+  border:1px dashed #c6d8fa;background:#fff;color:var(--blue-dark);font-size:12.5px;font-weight:800;
+  white-space:nowrap;box-shadow:var(--shadow-sm);transition:.13s;
+}
+.cat-manage:hover{background:var(--blue-50);border-color:var(--blue-200)}
+.cat-manage .ico{width:14px;height:14px;vertical-align:0}
+@media(max-width:520px){
+  .cat-manage{padding:0;width:36px;justify-content:center;border-style:solid}
+  .cat-manage .cm-label{display:none}
+  .cat-manage .ico{width:16px;height:16px}
+}
+.menu-strip{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 10px;margin-bottom:4px;scrollbar-width:thin}
+.menu-strip::-webkit-scrollbar{height:5px}
+.menu-strip::-webkit-scrollbar-thumb{background:var(--line-2);border-radius:9px}
+.menu-chip{
+  flex:none;display:flex;flex-direction:column;gap:2px;align-items:flex-start;
+  padding:9px 14px;border:1px solid var(--line);border-radius:14px;background:#fff;transition:.13s;min-width:100px;
+  box-shadow:var(--shadow-sm);
+}
+.menu-chip:hover{border-color:#cddcf3;background:var(--soft-2)}
+.menu-chip.on{border-color:var(--blue);background:var(--blue-50);box-shadow:0 0 0 2px rgba(46,99,230,.12)}
+.menu-chip .mc-name{font-size:13.5px;font-weight:800;color:var(--ink);white-space:nowrap}
+.menu-chip .mc-cost{font-size:11.5px;font-weight:700;color:var(--muted)}
+.menu-chip.on .mc-cost{color:var(--blue-dark)}
+.menu-chip.add{border-style:dashed;color:var(--blue);font-weight:800;font-size:13.5px;flex-direction:row;gap:5px;justify-content:center;align-items:center;min-width:104px;background:var(--soft-2)}
+.menu-chip.add:hover{background:var(--blue-50)}
+
+/* ========== 계산 화면 ========== */
+.calc-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,372px);gap:14px;align-items:start}
+.editor-head{display:flex;flex-direction:column;gap:10px;margin-bottom:14px}
+.name-row{display:flex;gap:8px;align-items:center}
+.name-input{font-size:18px !important;font-weight:800 !important;letter-spacing:-.3px;padding:8px 12px !important}
+.field-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-bottom:16px}
+.stepper{display:flex;align-items:center;border:1px solid var(--line-2);border-radius:11px;background:#fff;overflow:hidden;box-shadow:var(--shadow-sm)}
+.stepper input{border:0 !important;box-shadow:none !important;text-align:center;font-weight:800;font-size:17px;padding:9px 2px;min-width:0}
+.step-btn{width:38px;height:42px;flex:none;font-size:17px;font-weight:700;color:var(--blue);background:var(--soft-2);transition:.13s}
+.step-btn:hover{background:var(--blue-50)}
+.unit-toggle{
+  flex:none;height:26px;padding:0 9px;margin:0 3px;border-radius:7px;background:var(--blue-50);
+  color:var(--blue-dark);font-size:12px;font-weight:800;border:1px solid var(--blue-100);transition:.13s;
+}
+.unit-toggle:hover{background:var(--blue-100)}
+.unit-toggle.small{height:24px;padding:0 7px;font-size:11.5px;margin:0 4px 0 0}
+.quick-chips{margin-top:6px}
+.section{border-top:1px solid var(--line) ;padding-top:13px;margin-top:13px}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:6px}
+.section-head h3{font-size:14px;font-weight:800}
+.section-sum{font-size:12px;font-weight:700;color:var(--muted)}
+.rows{display:flex;flex-direction:column}
+.mrow{
+  display:grid;grid-template-columns:minmax(0,1fr) 116px 78px 92px 32px;gap:8px;align-items:center;
+  padding:8px 0;border-bottom:1px dashed var(--line);
+}
+.mrow:last-child{border-bottom:0}
+.mname{display:flex;flex-direction:column;min-width:0}
+.mname b{font-size:13.5px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mmeta{font-size:11px;color:var(--muted-2);font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mfield{display:flex;align-items:center;border:1px solid var(--line);border-radius:9px;padding:0 6px;background:#fff;transition:.13s;min-width:0}
+.mfield:focus-within{border-color:var(--blue);box-shadow:0 0 0 2px rgba(46,99,230,.12)}
+.mfield input{border:0 !important;box-shadow:none !important;padding:7px 2px;text-align:right;font-size:14px;font-weight:700;min-width:0}
+.mfield .u{font-size:11px;font-weight:700;color:var(--muted-2);padding-left:2px;white-space:nowrap}
+.mfield.loss{background:var(--soft-2)}
+.mcost{display:flex;flex-direction:column;align-items:flex-end;line-height:1.2;min-width:0}
+.mcost b{font-size:13.5px;font-weight:800;color:var(--ink)}
+.mcost .conv{font-size:10.5px;color:var(--blue);font-weight:700;white-space:nowrap}
+.empty-line{font-size:12.5px;color:var(--muted-2);padding:8px 0}
+.add-box{margin-top:14px;border:1px dashed var(--line-2);border-radius:14px;padding:12px;background:var(--soft-2)}
+.add-head{margin-bottom:8px;position:relative}
+.add-head input{font-size:14px;padding:8px 11px 8px 33px;background:#fff}
+.add-head .search-ico{position:absolute;left:11px;top:50%;transform:translateY(-50%);display:flex;color:var(--muted-2);pointer-events:none}
+.mat-chips{max-height:150px;overflow-y:auto;scrollbar-width:thin;padding:1px}
+.mat-chips::-webkit-scrollbar{width:5px}
+.mat-chips::-webkit-scrollbar-thumb{background:var(--line-2);border-radius:9px}
+.mat-chip{flex-direction:column;align-items:flex-start;gap:1px;padding:6px 10px;border-radius:9px}
+.mat-chip .mc-unit{font-size:10px;font-weight:600;color:var(--muted-2)}
+.mat-chip.added{border-color:var(--blue-100);background:var(--blue-50);opacity:.72}
+.mat-chip.added .mc-unit{color:var(--blue)}
+.add-box .hint{margin-top:8px}
+
+/* ========== 결과 카드 ========== */
+.result-card{position:sticky;top:80px}
+.result-head{display:flex;flex-direction:column;gap:2px;margin-bottom:12px}
+.eyebrow{font-size:10.5px;font-weight:800;color:var(--blue);letter-spacing:.06em;text-transform:uppercase;display:inline-flex;align-items:center;gap:5px}
+.eyebrow::before{content:"";width:6px;height:6px;border-radius:999px;background:var(--cyan);box-shadow:0 0 0 3px rgba(34,211,238,.16)}
+.result-head h3{font-size:17px;font-weight:800;letter-spacing:-.02em;color:var(--navy);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hero{background:linear-gradient(180deg,var(--blue-50) 0%,#f6faff 100%);border:1px solid var(--blue-100);border-radius:14px;padding:13px 14px}
+.hero-main{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.hero-main span{font-size:12.5px;font-weight:800;color:var(--blue-dark)}
+.hero-main strong{font-size:29px;font-weight:800;letter-spacing:-.035em;color:var(--blue-dark);line-height:1.1}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.kpi{background:#fff;border:1px solid rgba(15,23,42,.045);border-radius:11px;padding:8px 10px;display:flex;flex-direction:column;gap:1px;box-shadow:var(--shadow-sm)}
+.kpi span{font-size:11px;font-weight:700;color:var(--muted)}
+.kpi b{font-size:16px;font-weight:800;letter-spacing:-.3px}
+.kpi b[data-level=ok]{color:var(--ok)}
+.kpi b[data-level=mid]{color:var(--ink)}
+.kpi b[data-level=warn]{color:var(--warn)}
+.kpi b[data-level=bad]{color:var(--bad)}
+.batch-line{font-size:12px;color:var(--muted);margin-top:10px;line-height:1.6}
+.batch-line b{color:var(--ink-2);font-weight:800}
+.target{margin-top:14px;padding-top:13px;border-top:1px solid var(--line)}
+.target-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}
+.target-head span:first-child{font-size:13px;font-weight:800}
+.target-head .sub{font-size:11px;color:var(--muted-2);font-weight:600}
+.rec{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:11px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:9px 12px;box-shadow:var(--shadow-sm)}
+.rec > div{display:flex;flex-direction:column;line-height:1.2}
+.rec span{font-size:11px;font-weight:700;color:var(--muted)}
+.rec strong{font-size:21px;font-weight:800;color:var(--blue-dark);letter-spacing:-.5px}
+.rec .btn{padding:8px 13px;font-size:12.5px}
+.target .hint{margin-top:7px}
+.health{margin-top:12px;font-size:12px;font-weight:700;line-height:1.5;border-radius:11px;padding:9px 11px;background:var(--soft);color:var(--muted)}
+.health.ok{background:var(--ok-bg);color:#047857}
+.health.mid{background:var(--soft);color:#475569}
+.health.warn{background:var(--warn-bg);color:var(--warn)}
+.health.bad{background:var(--bad-bg);color:var(--bad)}
+
+/* ========== 배달 비교 ========== */
+.delivery-card{margin-top:14px}
+.fee-row{margin-bottom:12px}
+.fee-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:14px}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cmp{border:1px solid rgba(15,23,42,.045);border-radius:14px;padding:13px 14px;background:#fff;box-shadow:var(--shadow-sm)}
+.cmp.app{border-color:var(--blue-100);background:linear-gradient(180deg,#f7faff,#fff)}
+.cmp-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.cmp-name{font-size:12.5px;font-weight:800;color:var(--ink-2)}
+.cmp-price{font-size:11.5px;font-weight:700;color:var(--muted)}
+.cmp-net{display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding-bottom:9px;border-bottom:1px dashed var(--line)}
+.cmp-net span{font-size:11.5px;font-weight:700;color:var(--muted)}
+.cmp-net b{font-size:23px;font-weight:800;letter-spacing:-.7px;color:var(--ink)}
+.cmp-net b.pos{color:var(--ok)}
+.cmp-net b.neg{color:var(--bad)}
+.cmp-lines{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:4px}
+.cmp-lines li{display:flex;justify-content:space-between;gap:8px;font-size:11.5px;color:var(--muted);font-weight:600}
+.cmp-lines b{color:var(--ink-2);font-weight:700}
+.cmp-per{margin:6px 0 0;font-size:11px;font-weight:700;color:var(--muted)}
+.cmp-per b{color:var(--ink-2);font-weight:800}
+.margin-custom{display:flex;align-items:center;gap:8px;margin-top:8px}
+.margin-custom[hidden]{display:none}
+.margin-custom label{font-size:12px;font-weight:700;color:var(--muted);white-space:nowrap}
+.margin-custom .unit-input{flex:1;min-width:0}
+.batch-hint{margin:6px 0 0;font-size:11px;line-height:1.45}
+.diff-line{margin-top:12px;font-size:13px;font-weight:700;color:var(--ink-2);background:var(--soft-2);border-radius:11px;padding:10px 12px;border:1px solid var(--line)}
+.diff-line b{color:var(--blue-dark);font-size:15px}
+.diff-line.neg b{color:var(--bad)}
+#dv-needed{margin-top:7px}
+
+/* ========== 재료 단가표 ========== */
+.mat-form{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 14px;align-items:end}
+.mat-form .mf.name{grid-column:span 2}
+.mf{display:flex;flex-direction:column;gap:6px;min-width:0}
+.mf > label{font-size:12px;font-weight:700;color:var(--muted)}
+.mat-form .mf.preview{grid-column:span 2;flex-direction:row;align-items:center;justify-content:space-between;gap:10px;border:1px dashed var(--line-2);border-radius:10px;background:var(--soft-2);padding:9px 12px}
+.mf.preview span{font-size:11.5px;font-weight:700;color:var(--muted)}
+.mf.preview b{font-size:17px;font-weight:800;color:var(--blue-dark);white-space:nowrap}
+.density-wrap{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:10px;border-top:1px dashed var(--line);padding-top:11px;margin-top:2px}
+.density-wrap .dlabel{font-size:12px;font-weight:800;color:var(--ink-2);display:flex;align-items:center;gap:6px}
+.density-wrap .dlabel em{font-style:normal;font-size:11px;font-weight:600;color:var(--muted-2)}
+.density-input{display:flex;align-items:center;border:1px solid var(--line-2);border-radius:9px;padding-right:9px;width:108px;background:#fff}
+.density-input input{border:0 !important;box-shadow:none !important;padding:7px 9px;font-weight:800;text-align:right}
+.density-input em{font-style:normal;font-size:11px;font-weight:700;color:var(--muted);white-space:nowrap}
+.mat-list-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.count-badge{display:inline-block;font-size:11px;font-weight:800;color:var(--blue-dark);background:var(--blue-50);border-radius:999px;padding:3px 9px;vertical-align:2px;margin-left:4px}
+.mat-row{
+  display:grid;grid-template-columns:minmax(0,1.25fr) 104px 84px 86px 110px 96px 118px;gap:10px;align-items:center;
+  padding:8px 0;border-bottom:1px dashed var(--line);
+}
+.mat-na{display:block;font-size:13px;font-weight:700;color:var(--muted-2);text-align:center;padding:6px 0}
+.mat-head{display:grid;grid-template-columns:minmax(0,1.25fr) 104px 84px 86px 110px 96px 118px;gap:10px;padding:0 0 7px;border-bottom:1px solid var(--line-2);font-size:11px;font-weight:700;color:var(--muted-2);letter-spacing:-.1px}
+.mat-row:last-child{border-bottom:0}
+.cell-name{display:flex;align-items:center;gap:6px;min-width:0}
+.cell-name input{padding:7px 9px;font-size:13.5px;font-weight:700}
+.mat-cell{display:flex;flex-direction:column;gap:2px;min-width:0}
+.mat-cell > span.lbl{display:none;font-size:10.5px;color:var(--muted-2);font-weight:700}
+.mat-cell input, .mat-cell select{padding:6px 8px;font-size:12.5px;border-radius:8px}
+.mat-cell .unit-price{font-size:13px;font-weight:800;color:var(--blue-dark);white-space:nowrap;padding:6px 0}
+.mat-cell .unit-price small{font-size:10.5px;font-weight:700;color:var(--muted);display:block}
+.mat-cat-badge{font-size:11px;font-weight:800;padding:5px 9px;border-radius:999px;text-align:center;white-space:nowrap}
+.mat-cat-badge.ing{background:var(--blue-50);color:var(--blue-dark)}
+.mat-cat-badge.pkg{background:var(--warm-bg);color:var(--warm)}
+.mat-cat-toggle{width:100%;padding:7px 6px;border-radius:9px;font-size:12px;font-weight:800;border:1px solid var(--blue-100);background:var(--blue-50);color:var(--blue-dark);transition:.13s;white-space:nowrap}
+.mat-cat-toggle:hover{filter:brightness(.97)}
+.mat-cat-toggle.pkg{border-color:#f2dcc4;background:var(--warm-bg);color:var(--warm)}
+.mat-empty{padding:26px 8px;text-align:center;color:var(--muted-2);font-size:13px}
+
+/* ========== 손익분기 ========== */
+.bep-top{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:14px}
+.bep-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-top:12px;border-top:1px solid var(--line);margin-top:14px}
+.total-chip{font-size:12.5px;font-weight:800;color:var(--muted);background:var(--soft);border-radius:999px;padding:8px 13px}
+.total-chip b{color:var(--blue-dark);font-size:15px;font-weight:800;margin-left:4px}
+.bep-mode{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0 10px}
+.bep-menu-chips{margin-bottom:12px}
+.direct-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:460px;margin-bottom:12px}
+.bep-results{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px}
+.bep-card{border:1px solid rgba(15,23,42,.045);border-radius:14px;padding:13px 14px;background:#fff;box-shadow:var(--shadow-sm)}
+.bep-card.highlight{background:linear-gradient(180deg,var(--blue-50),#fff);border-color:var(--blue-100)}
+.bep-card span{font-size:11.5px;font-weight:700;color:var(--muted);display:block}
+.bep-card b{font-size:24px;font-weight:800;letter-spacing:-.7px;color:var(--ink);line-height:1.2;display:block;margin-top:3px}
+.bep-card.highlight b{color:var(--blue-dark)}
+.bep-card small{font-size:11px;color:var(--muted-2);font-weight:600}
+.bep-note{margin-top:12px;font-size:12px;color:var(--muted);background:var(--soft);border-radius:11px;padding:10px 12px;line-height:1.6}
+
+/* ========== 인쇄·기록 파일 ========== */
+.print-toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.print-guide{font-size:12.5px;color:var(--muted);margin-bottom:14px;line-height:1.6}
+.print-preview{background:var(--soft);border-radius:14px;padding:16px;overflow-x:auto}
+.print-sheet{background:#fff;max-width:820px;margin:0 auto;padding:30px 32px;box-shadow:0 2px 10px rgba(15,23,42,.08);border-radius:4px}
+.p-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;border-bottom:2px solid var(--blue);padding-bottom:12px;margin-bottom:16px}
+.p-head h1{font-size:22px;font-weight:800;letter-spacing:-.6px}
+.p-head p{font-size:11.5px;color:var(--muted);font-weight:700;margin-top:2px}
+.p-meta{font-size:11px;color:var(--muted);text-align:right;line-height:1.6;white-space:nowrap}
+.p-table{width:100%;border-collapse:collapse;font-size:11.5px}
+.p-table th{background:var(--soft);font-weight:800;color:var(--ink-2);text-align:left;padding:7px 8px;border-bottom:1px solid var(--line-2);white-space:nowrap}
+.p-table td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.p-table .r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.p-table td.nm{font-weight:800}
+.p-summary{margin-bottom:20px}
+.p-sub{font-size:14px;font-weight:800;margin:18px 0 10px;padding-left:8px;border-left:4px solid var(--blue)}
+.p-menu{margin-bottom:16px;break-inside:avoid}
+.p-menu h3{font-size:12.5px;font-weight:800;margin-bottom:5px;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px}
+.p-menu h3 span{font-size:10.5px;font-weight:600;color:var(--muted)}
+.p-detail th{font-size:10px;padding:5px 7px}
+.p-detail td{font-size:10.5px;padding:5px 7px}
+.p-detail tfoot th{background:var(--blue-50);font-size:10.5px;border-bottom:0}
+.p-foot{margin-top:18px;padding-top:10px;border-top:1px solid var(--line);font-size:10px;color:var(--muted);text-align:center}
+
+/* ========== 확인 모달 — window.confirm() 대신 앱 안에서 묻기 (앱 내부 뷰어·WebView에서도 동작) ========== */
+.modal-back{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(15,23,42,.52);overflow:auto}
+.modal-back[hidden]{display:none}
+body.ask-open{overflow:hidden}
+.modal{width:100%;max-width:390px;max-height:100%;overflow-y:auto;background:#fff;border-radius:var(--radius);box-shadow:0 26px 60px -22px rgba(15,23,42,.6);padding:18px 18px 15px;animation:modalIn .16s ease-out}
+@keyframes modalIn{from{opacity:0;transform:translateY(8px) scale(.985)}to{opacity:1;transform:none}}
+.modal h3{font-size:16px;font-weight:800;letter-spacing:-.02em;color:var(--navy)}
+.modal p{margin-top:6px;font-size:13.5px;color:var(--muted);white-space:pre-line;line-height:1.6}
+.modal-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:16px;flex-wrap:wrap}
+.modal-actions .btn{min-height:40px;padding:0 15px;font-size:13.5px}
+.modal-actions #ask-extra{flex:1 0 100%;justify-content:center}
+
+/* ========== 분류 관리 모달 ========== */
+.modal.cat-modal{max-width:520px}
+.cat-modal-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.cat-modal-head h3{font-size:17px;font-weight:800;letter-spacing:-.02em;color:var(--navy)}
+.cat-modal-desc{margin-top:5px;font-size:12.5px;color:var(--muted);line-height:1.55;white-space:normal}
+.cat-list{margin-top:12px;display:flex;flex-direction:column;gap:8px}
+.cat-row{display:grid;grid-template-columns:36px minmax(0,1fr) auto 32px;gap:8px;align-items:center;background:var(--soft-2);border:1px solid var(--line);border-radius:12px;padding:7px 9px}
+.cat-icon-btn{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;border:1px solid var(--line);background:#fff;color:var(--blue-dark);transition:.13s}
+.cat-icon-btn:hover{border-color:var(--blue-200);background:var(--blue-50)}
+.cat-name-input{min-height:36px;padding:7px 10px !important;font-size:14px;font-weight:800}
+.cat-count{font-size:11px;font-weight:700;color:var(--muted-2);white-space:nowrap}
+.cat-row .icon-btn:disabled{opacity:.38;cursor:not-allowed}
+.cat-row .icon-btn:disabled:hover{background:#fff;color:var(--muted);border-color:var(--line)}
+.cat-icons{display:flex;flex-wrap:wrap;gap:6px;padding:1px 0 3px 44px}
+.cat-icon-chip{display:inline-flex;align-items:center;gap:5px;min-height:32px;padding:0 10px;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:11.5px;font-weight:800;color:#52627a;transition:.13s;box-shadow:var(--shadow-sm)}
+.cat-icon-chip:hover{border-color:#cddcf3;background:var(--soft-2);color:var(--navy)}
+.cat-icon-chip.on{background:var(--blue-50);border-color:var(--blue-200);color:var(--blue-dark)}
+.cat-icon-chip .ico{width:15px;height:15px}
+.cat-confirm{background:var(--bad-bg);border:1px solid #f6d9d9;border-radius:12px;padding:10px 12px}
+.cat-confirm p{margin:0;font-size:12.5px;color:#8a2019;line-height:1.55;white-space:normal}
+.cat-confirm b{font-weight:800}
+.cat-confirm-actions{display:flex;justify-content:flex-end;gap:6px;margin-top:8px}
+.cat-min-note{margin-top:9px;font-size:12px;font-weight:700;color:var(--warn);background:var(--warn-bg);border-radius:9px;padding:7px 10px}
+.cat-add{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line-2)}
+.cat-add h4{font-size:13px;font-weight:800;color:var(--navy)}
+.cat-add-row{display:flex;gap:7px;margin-top:8px}
+.cat-add-row input{flex:1;min-width:0}
+.cat-add-row .btn{flex:none;min-height:40px}
+.cat-add .cat-icons{padding-left:0;margin-top:8px}
+@media(max-width:430px){
+  .cat-count{display:none}
+  .cat-row{grid-template-columns:34px minmax(0,1fr) 32px}
+  .cat-icons{padding-left:0}
+}
+
+/* ========== 토스트/푸터 ========== */
+.toast{
+  position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:90;
+  background:linear-gradient(180deg,#22304a,#162238);color:#fff;font-size:13px;font-weight:800;padding:11px 18px;border-radius:999px;
+  box-shadow:0 12px 28px -12px rgba(15,23,42,.6);animation:toastIn .2s ease-out;max-width:calc(100vw - 32px);text-align:center;
+}
+@keyframes toastIn{from{opacity:0;transform:translate(-50%,8px)}to{opacity:1;transform:translate(-50%,0)}}
+.app-footer{max-width:1180px;margin:0 auto;padding:0 16px 40px;font-size:11.5px;color:var(--muted-2);text-align:center;line-height:1.7}
+
+/* ========== 반응형 ========== */
+@media(max-width:1024px){
+  .calc-grid{grid-template-columns:minmax(0,1fr)}
+  .result-card{position:static}
+}
+@media(max-width:860px){
+  .fee-grid{grid-template-columns:1fr 1fr}
+  .bep-top{grid-template-columns:1fr 1fr}
+  .bep-results{grid-template-columns:1fr 1fr}
+  .mat-row{grid-template-columns:minmax(0,1fr) 1fr 1fr;gap:8px 10px}
+  .mat-head{display:none}
+  .mat-row .cell-name{grid-column:1/-1}
+  .mat-cell > span.lbl{display:block}
+  .mat-row .cell-unitprice{grid-column:1/-1}
+  .mat-row .cell-del{position:absolute;right:0;top:8px}
+  .mat-row{position:relative}
+}
+@media(max-width:640px){
+  body{font-size:15px}
+  .app-header{padding:10px 14px;padding-top:calc(10px + env(safe-area-inset-top))}
+  .brand-badge{width:38px;height:38px;border-radius:12px;padding:3px}
+  .brand-mark{width:32px;height:32px;border-radius:9px}
+  .brand h1{font-size:16px}
+  main{padding:16px 12px 56px}
+  .card{padding:14px;border-radius:14px}
+  .tabbar{padding:7px 12px}
+  .tab{padding:8px 12px;font-size:13px}
+  .panel-head h2{font-size:18px}
+  .field-grid{grid-template-columns:1fr;gap:12px}
+  .mrow{grid-template-columns:minmax(0,1fr) 92px 70px 32px;grid-template-areas:
+      "name name name del"
+      "qty  loss cost cost";row-gap:7px;column-gap:7px;padding:10px 0}
+  .mrow .mname{grid-area:name}
+  .mrow .mfield.qty{grid-area:qty}
+  .mrow .mfield.loss{grid-area:loss}
+  .mrow .mcost{grid-area:cost;align-items:flex-end;justify-content:center}
+  .mrow .icon-btn{grid-area:del}
+  .mat-form{grid-template-columns:1fr 1fr;gap:10px}
+  .mat-form .mf.name,.mat-form .mf.cat,.mat-form .mf.unit,.mat-form .mf.preview{grid-column:1/-1}
+  .mat-form .density-wrap{grid-column:1/-1}
+  .mat-form #mat-add{grid-column:1/-1}
+  .fee-grid{grid-template-columns:1fr 1fr;gap:10px}
+  .compare{grid-template-columns:1fr}
+  .bep-top{grid-template-columns:1fr 1fr}
+  .bep-results{grid-template-columns:1fr 1fr}
+  .bep-card b{font-size:21px}
+  .direct-grid{grid-template-columns:1fr 1fr}
+  .mat-row{grid-template-columns:1fr 1fr;gap:8px 10px}
+  .mat-row .cell-name{grid-column:1/-1}
+  .mat-row .cell-unitprice{grid-column:1/-1}
+  .print-preview{padding:8px}
+  .print-sheet{padding:18px 14px;max-width:100%;overflow-x:auto}
+  .p-table{min-width:620px}
+  .p-detail{min-width:420px}
+  .p-meta{white-space:normal}
+  .p-head h1{font-size:20px}
+  input[type=number],input[type=text],input[type=search],select,.input{font-size:16px}
+  .hero-main strong{font-size:26px}
+  .mfield input{font-size:15px}
+  .unit-input.big input{font-size:18px}
+}
+@media(max-width:430px){
+  .tabbar{gap:5px;padding:7px 10px}
+  .tab{flex:1 1 0;min-width:0;flex-direction:column;align-items:center;gap:3px;padding:7px 4px;font-size:11.5px;line-height:1.15;border-radius:14px}
+  .tab .tab-ico{margin-right:0;display:flex}
+  .tab .tab-ico .ico{width:15px;height:15px}
+}
+
+/* ========== 인쇄 ========== */
+@media print{
+  @page{size:A4;margin:12mm}
+  body{background:#fff;font-size:11pt}
+  .app-header,.tabbar,.app-footer,.toast,#toast,.sample-bar{display:none !important}
+  .panel{display:none !important;animation:none}
+  #panel-print{display:block !important;padding:0;max-width:none}
+  .print-toolbar,.print-guide,.panel-head{display:none !important}
+  main{max-width:none;padding:0}
+  .print-preview{background:none;padding:0;box-shadow:none;overflow:visible;border-radius:0}
+  .print-sheet{box-shadow:none;padding:0;max-width:none;width:100%;border-radius:0;overflow:visible}
+  .p-table{font-size:9pt;min-width:0 !important}
+  .p-table th{padding:5px 6px;background:#f1f5f9 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .p-table td{padding:5px 6px}
+  .p-head h1{font-size:18pt}
+  .p-menu{break-inside:avoid;page-break-inside:avoid}
+  .p-sub{font-size:11pt;margin:12px 0 6px}
+  .p-detail th,.p-detail td{font-size:8.5pt;padding:4px 6px}
+  .p-foot{font-size:8pt}
+  a{text-decoration:none;color:inherit}
+}
+</style>
+</head>
+<body>
+
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-clipboard" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M8 11h8"/><path d="M8 15h5"/></symbol>
+  <symbol id="i-basket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 11-1 9"/><path d="m19 11-4-7"/><path d="M2 11h20"/><path d="m3.5 11 1.6 7.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6l1.6-7.4"/><path d="M4.5 16h15"/><path d="m5 11 4-7"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></symbol>
+  <symbol id="i-printer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/><rect x="6" y="14" width="12" height="8" rx="1"/></symbol>
+  <symbol id="i-coffee" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M6 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h13a4 4 0 1 1 0 8h-.5"/></symbol>
+  <symbol id="i-croissant" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4.6 13.11 5.79-3.21c1.89-1.05 4.79 1.78 3.71 3.71l-3.22 5.81C8.8 23.16.79 15.23 4.6 13.11Z"/><path d="m10.5 9.5-1-2.29C9.2 6.48 8.8 6 8 6H5c0-3.5 2-5 4-5 2.5 0 2 3 2 4.5"/><path d="m14.5 13.5 2.29 1c.73.3 1.21.7 1.21 1.5v3.5c0 1.71-.5 2.5-2.5 2.5a7.7 7.7 0 0 1-4.8-2"/><path d="M18 16c1.55 0 4-.24 4 2 0 2-2.17 2.5-4 2.5"/></symbol>
+  <symbol id="i-cake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M2 21h20"/><path d="M7 8v3"/><path d="M12 8v3"/><path d="M17 8v3"/><path d="M7 4h.01"/><path d="M12 4h.01"/><path d="M17 4h.01"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 5.5 12 8c0-2.5 1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12.6 2.6A2 2 0 0 0 11.2 2H4a2 2 0 0 0-2 2v7.2a2 2 0 0 0 .6 1.4l8.7 8.7a2.4 2.4 0 0 0 3.4 0l6.6-6.6a2.4 2.4 0 0 0 0-3.4Z"/><circle cx="7.5" cy="7.5" r="1.2"/></symbol>
+  <symbol id="i-utensils" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Z"/><path d="M21 15v7"/></symbol>
+  <symbol id="i-cup" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12"/><path d="m7 8 1 11.2A2 2 0 0 0 10 21h4a2 2 0 0 0 2-1.8L17 8"/><path d="M9 4h6"/><path d="M9 12h6"/></symbol>
+  <symbol id="i-wheat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V9"/><path d="M12 9c0-2.5 1.4-4.4 3.8-5C15.8 6.4 14.4 9 12 9Z"/><path d="M12 9c0-2.5-1.4-4.4-3.8-5C8.2 6.4 9.6 9 12 9Z"/><path d="M12 14c0-2.5 1.4-4.4 3.8-5C15.8 11.4 14.4 14 12 14Z"/><path d="M12 14c0-2.5-1.4-4.4-3.8-5C8.2 11.4 9.6 14 12 14Z"/><path d="M12 19c0-2.5 1.4-4.4 3.8-5C15.8 16.4 14.4 19 12 19Z"/><path d="M12 19c0-2.5-1.4-4.4-3.8-5C8.2 16.4 9.6 19 12 19Z"/></symbol>
+  <symbol id="i-package" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73Z"/><path d="M12 22V12"/><path d="m3.3 7 8.7 5 8.7-5"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a1 1 0 0 0-1-1H2a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.5 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></symbol>
+  <symbol id="i-store" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10 12 3l9 7"/><path d="M3 10h18"/><path d="M5.5 10v10h13V10"/><path d="M10 20v-5.5h4V20"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18.5h2"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></symbol>
+  <symbol id="i-pencil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></symbol>
+  <symbol id="i-spreadsheet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M8 13h2"/><path d="M14 13h2"/><path d="M8 17h2"/><path d="M14 17h2"/></symbol>
+  <symbol id="i-save" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15.2 3a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/><path d="M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7"/><path d="M7 3v4a1 1 0 0 0 1 1h7"/></symbol>
+  <symbol id="i-folder-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"/></symbol>
+  <symbol id="i-rotate" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M10 11v6"/><path d="M14 11v6"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+</svg>
+
+<header class="app-header">
+  <div class="brand">
+    <div class="brand-badge" aria-hidden="true"><img class="brand-mark" width="192" height="192" alt="" src="data:image/png;base64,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"></div>
+    <div>
+      <h1>레시피 원가 계산기</h1>
+      <p><svg class="ico ico-sm" aria-hidden="true"><use href="#i-coffee"/></svg>카페 · 제과 · 공방</p>
+    </div>
+  </div>
+  <span class="save-badge" id="save-badge"><svg class="ico ico-sm" aria-hidden="true"><use href="#i-check"/></svg> 자동 저장</span>
+</header>
+
+<!-- 예시(샘플) 메뉴 안내 — [예시 비우기]나 [닫기]를 누르면 다시 뜨지 않음 -->
+<div class="sample-bar" id="sample-bar" hidden>
+  <span class="sb-ico" aria-hidden="true"><svg class="ico"><use href="#i-clipboard"/></svg></span>
+  <p>예시 메뉴와 기본 재료가 들어 있어요. 눌러서 고쳐 보거나 비우고 시작하세요.</p>
+  <span class="sb-actions">
+    <button type="button" class="sb-btn clear" data-act="clear-sample" aria-label="예시 메뉴 5개 비우기" title="예시 메뉴 5개 비우기">예시 비우기</button>
+    <button type="button" class="sb-btn close" data-act="dismiss-sample" aria-label="안내 닫기" title="안내 닫기"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button>
+  </span>
+</div>
+
+<nav class="tabbar" id="tabbar" aria-label="화면 선택">
+  <button class="tab active" data-tab="calc"><span class="tab-ico" aria-hidden="true"><svg class="ico"><use href="#i-clipboard"/></svg></span>메뉴 원가</button>
+  <button class="tab" data-tab="mat"><span class="tab-ico" aria-hidden="true"><svg class="ico"><use href="#i-basket"/></svg></span>재료 단가표</button>
+  <button class="tab" data-tab="bep"><span class="tab-ico" aria-hidden="true"><svg class="ico"><use href="#i-chart"/></svg></span>손익분기</button>
+  <button class="tab" data-tab="print"><span class="tab-ico" aria-hidden="true"><svg class="ico"><use href="#i-printer"/></svg></span>인쇄·기록 파일</button>
+</nav>
+
+<main>
+
+  <!-- ========== 1. 메뉴 원가 ========== -->
+  <section class="panel active" id="panel-calc" data-panel="calc">
+    <div class="panel-head">
+      <h2>메뉴 원가 계산</h2>
+      <p>1회 생산(배치) 기준으로 재료를 넣으면 1개 원가·원가율·마진을 바로 계산합니다. 아래는 예시 데이터이니 숫자를 눌러 고쳐 보세요.</p>
+    </div>
+
+    <div class="cat-bar">
+      <div class="cat-tabs" id="cat-tabs" role="tablist" aria-label="메뉴 분류"></div>
+      <button type="button" class="cat-manage" data-act="cat-manage" aria-label="분류 추가·수정·삭제" title="분류 추가·수정·삭제"><svg class="ico" aria-hidden="true"><use href="#i-pencil"/></svg><span class="cm-label">분류 관리</span></button>
+    </div>
+    <div class="menu-strip" id="menu-chips"></div>
+
+    <div class="calc-grid">
+      <div class="card" id="editor-card"></div>
+
+      <aside class="card result-card" aria-live="polite">
+        <div class="result-head">
+          <span class="eyebrow">1개 기준</span>
+          <h3 id="res-menu-name">—</h3>
+        </div>
+        <div class="hero">
+          <div class="hero-main"><span>1개 원가</span><strong id="res-unit-cost">—</strong></div>
+          <div class="kpis">
+            <div class="kpi"><span>원가율</span><b id="res-cost-rate">—</b></div>
+            <div class="kpi"><span>1개 마진</span><b id="res-unit-margin">—</b></div>
+          </div>
+        </div>
+        <p class="batch-line">1회 생산 <b id="res-batch-qty">—</b> · 총 원가 <b id="res-batch-cost">—</b> · 총 마진 <b id="res-batch-margin">—</b></p>
+
+        <div class="target">
+          <div class="target-head"><span>목표 마진율</span><span class="sub">판매가 대비</span></div>
+          <div class="chips" id="margin-chips">
+            <button class="chip" data-act="margin" data-m="60">60%</button>
+            <button class="chip" data-act="margin" data-m="65">65%</button>
+            <button class="chip" data-act="margin" data-m="70">70%</button>
+            <button class="chip" data-act="margin" data-m="75">75%</button>
+            <button class="chip" data-act="margin-edit" id="margin-edit-btn" aria-expanded="false" aria-controls="margin-custom">직접입력</button>
+          </div>
+          <div class="margin-custom" id="margin-custom" hidden>
+            <label for="margin-custom-input">목표 마진율</label>
+            <div class="unit-input"><input id="margin-custom-input" type="number" min="1" max="95" step="1" inputmode="numeric" aria-label="목표 마진율 직접입력"><em>%</em></div>
+          </div>
+          <div class="rec">
+            <div><span>추천 판매가</span><strong id="rec-price">—</strong></div>
+            <button class="btn primary" data-act="apply-rec">이 가격 적용</button>
+          </div>
+          <p class="hint" id="rec-hint">재료를 넣으면 목표 마진에 맞는 판매가를 계산합니다.</p>
+        </div>
+        <p class="health mid" id="health-note">판매가를 입력하면 원가율을 짚어 드립니다.</p>
+      </aside>
+    </div>
+
+    <div class="card delivery-card" id="delivery-card">
+      <div class="card-head">
+        <div>
+          <h3><svg class="ico ico-head" aria-hidden="true"><use href="#i-truck"/></svg>매장 vs 배달앱, 실제로 남는 돈</h3>
+          <p class="sub" id="dv-sub">부가세·중개수수료·결제수수료·점주부담 배달비를 빼고 1개당 순이익을 비교합니다.</p>
+        </div>
+        <div class="chips" id="vat-chips">
+          <button class="chip" data-vat="incl">부가세 포함 10%</button>
+          <button class="chip" data-vat="none">간이·면세</button>
+        </div>
+      </div>
+
+      <div class="fee-row">
+        <div class="chips" id="fee-presets">
+          <button class="chip" data-preset="store"><svg class="ico ico-sm" aria-hidden="true"><use href="#i-store"/></svg>매장판매</button>
+          <button class="chip" data-preset="app"><svg class="ico ico-sm" aria-hidden="true"><use href="#i-phone"/></svg>배달앱(중개+결제)</button>
+          <button class="chip" data-preset="takeout"><svg class="ico ico-sm" aria-hidden="true"><use href="#i-bag"/></svg>포장</button>
+        </div>
+      </div>
+
+      <div class="fee-grid">
+        <div class="field">
+          <span id="dv-price-label">배달앱 판매가</span>
+          <div class="unit-input"><input id="dv-price" type="number" min="0" step="100" inputmode="numeric" aria-label="배달앱 판매가"><em>원</em></div>
+          <button class="link-btn" data-act="dv-same">매장가 그대로</button>
+        </div>
+        <div class="field">
+          <span>중개수수료</span>
+          <div class="unit-input"><input id="dv-broker" type="number" min="0" step="0.1" inputmode="decimal" aria-label="중개수수료"><em>%</em></div>
+        </div>
+        <div class="field">
+          <span>결제수수료</span>
+          <div class="unit-input"><input id="dv-pay" type="number" min="0" step="0.1" inputmode="decimal" aria-label="결제수수료"><em>%</em></div>
+        </div>
+        <div class="field">
+          <span>점주부담 배달비</span>
+          <div class="unit-input"><input id="dv-fee" type="number" min="0" step="100" inputmode="numeric" aria-label="점주부담 배달비"><em>원</em></div>
+        </div>
+      </div>
+
+      <div class="compare">
+        <div class="cmp store">
+          <div class="cmp-top"><span class="cmp-name"><svg class="ico ico-sm" aria-hidden="true"><use href="#i-store"/></svg> 매장 판매</span><span class="cmp-price" id="dv-store-price">—</span></div>
+          <div class="cmp-net"><span id="dv-store-net-label">1개 순이익</span><b id="dv-store-net">—</b></div>
+          <p class="cmp-per" id="dv-store-per"></p>
+          <ul class="cmp-lines">
+            <li><span>매출(공급가액)</span><b id="dv-store-supply">—</b></li>
+            <li><span>재료·포장 원가</span><b id="dv-store-cost">—</b></li>
+          </ul>
+        </div>
+        <div class="cmp app">
+          <div class="cmp-top"><span class="cmp-name"><svg class="ico ico-sm" aria-hidden="true"><use href="#i-phone"/></svg> 배달앱 판매</span><span class="cmp-price" id="dv-app-price">—</span></div>
+          <div class="cmp-net"><span id="dv-app-net-label">1개 순이익</span><b id="dv-app-net">—</b></div>
+          <p class="cmp-per" id="dv-app-per"></p>
+          <ul class="cmp-lines">
+            <li><span>매출(공급가액)</span><b id="dv-app-supply">—</b></li>
+            <li><span>수수료</span><b id="dv-app-commission">—</b></li>
+            <li><span>점주부담 배달비</span><b id="dv-app-fee">—</b></li>
+            <li><span>재료·포장 원가</span><b id="dv-app-cost">—</b></li>
+          </ul>
+        </div>
+      </div>
+      <p class="diff-line" id="dv-diff">배달앱 판매가는 위에서 정해 주세요.</p>
+      <p class="hint" id="dv-needed"></p>
+    </div>
+  </section>
+
+  <!-- ========== 2. 재료 단가표 ========== -->
+  <section class="panel" id="panel-mat" data-panel="mat">
+    <div class="panel-head">
+      <h2>재료·포장재 단가표</h2>
+      <p>구매 단위와 가격을 넣으면 1g / 1ml / 1개당 단가를 자동으로 계산합니다. 액체는 비중(g/ml)을 넣어 두면 레시피에서 g↔ml로 자유롭게 바꿔 쓸 수 있습니다.</p>
+    </div>
+
+    <div class="card">
+      <form id="mat-form" class="mat-form" autocomplete="off">
+        <div class="mf name">
+          <label for="mat-name">재료·포장재 이름</label>
+          <input id="mat-name" type="text" placeholder="예: 아몬드가루, 테이크아웃 컵" maxlength="30">
+        </div>
+        <div class="mf">
+          <label>분류</label>
+          <div class="chips" id="mat-cat-chips">
+            <button type="button" class="chip on" data-mcat="ing"><svg class="ico ico-sm" aria-hidden="true"><use href="#i-wheat"/></svg>식재료</button>
+            <button type="button" class="chip" data-mcat="pkg"><svg class="ico ico-sm" aria-hidden="true"><use href="#i-package"/></svg>포장재</button>
+          </div>
+        </div>
+        <div class="mf">
+          <label>구매 단위</label>
+          <div class="chips" id="mat-unit-chips">
+            <button type="button" class="chip on" data-munit="kg">kg</button>
+            <button type="button" class="chip" data-munit="g">g</button>
+            <button type="button" class="chip" data-munit="L">L</button>
+            <button type="button" class="chip" data-munit="ml">ml</button>
+            <button type="button" class="chip" data-munit="ea">개</button>
+          </div>
+        </div>
+        <div class="mf">
+          <label for="mat-pqty">구매 수량</label>
+          <input id="mat-pqty" type="number" min="0" step="any" inputmode="decimal" value="1">
+        </div>
+        <div class="mf">
+          <label for="mat-pprice">구매 가격(원)</label>
+          <input id="mat-pprice" type="number" min="0" step="any" inputmode="numeric" placeholder="0">
+        </div>
+        <div class="density-wrap" id="mat-density-wrap" hidden>
+          <span class="dlabel">비중 <em>(1ml의 무게, g/ml)</em></span>
+          <div class="density-input"><input id="mat-density" type="number" min="0.1" step="0.01" inputmode="decimal" value="1"><em>g/ml</em></div>
+          <div class="chips" id="density-presets">
+            <button type="button" class="chip tiny" data-density="1">물 1.0</button>
+            <button type="button" class="chip tiny" data-density="1.03">우유·생크림 1.03</button>
+            <button type="button" class="chip tiny" data-density="0.91">오일 0.91</button>
+            <button type="button" class="chip tiny" data-density="1.38">꿀·시럽 1.38</button>
+          </div>
+        </div>
+
+        <div class="mf preview">
+          <span>단위당 단가</span>
+          <b id="mat-preview">—</b>
+        </div>
+        <button class="btn primary" id="mat-add" type="submit"><svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg>추가</button>
+      </form>
+    </div>
+
+    <div class="card">
+      <div class="mat-list-head">
+        <div class="card-head" style="margin:0">
+          <div>
+            <h3>등록된 재료·포장재 <span class="count-badge" id="mat-count"></span></h3>
+            <p class="sub">표에서 바로 고칠 수 있습니다. 단가가 바뀌면 모든 메뉴에 즉시 반영됩니다.</p>
+          </div>
+        </div>
+        <div class="chips" id="mat-filter">
+          <button class="chip on" data-matfilter="all">전체</button>
+          <button class="chip" data-matfilter="ing"><svg class="ico ico-sm" aria-hidden="true"><use href="#i-wheat"/></svg>식재료</button>
+          <button class="chip" data-matfilter="pkg"><svg class="ico ico-sm" aria-hidden="true"><use href="#i-package"/></svg>포장재</button>
+        </div>
+      </div>
+      <div class="mat-head">
+        <span>이름</span><span>분류</span><span>구매단위</span><span>수량</span><span>구매가격(원)</span><span>비중(g/ml)</span><span>단위당 단가</span>
+      </div>
+      <div id="mat-list"></div>
+    </div>
+  </section>
+
+  <!-- ========== 3. 손익분기 ========== -->
+  <section class="panel" id="panel-bep" data-panel="bep">
+    <div class="panel-head">
+      <h2>손익분기·고정비 계산</h2>
+      <p>한 달 고정비를 넣으면 주력 메뉴를 몇 개 팔아야 본전을 넘는지 월·일 판매량으로 보여 줍니다.</p>
+    </div>
+
+    <div class="card">
+      <div class="bep-top">
+        <div class="field"><label for="fx-rent">월세</label><div class="unit-input"><input id="fx-rent" data-bep="rent" type="number" min="0" step="10000" inputmode="numeric"><em>원</em></div></div>
+        <div class="field"><label for="fx-maint">관리비</label><div class="unit-input"><input id="fx-maint" data-bep="maint" type="number" min="0" step="10000" inputmode="numeric"><em>원</em></div></div>
+        <div class="field"><label for="fx-labor">인건비(본인 포함)</label><div class="unit-input"><input id="fx-labor" data-bep="labor" type="number" min="0" step="10000" inputmode="numeric"><em>원</em></div></div>
+        <div class="field"><label for="fx-etc">기타 고정비</label><div class="unit-input"><input id="fx-etc" data-bep="etc" type="number" min="0" step="10000" inputmode="numeric"><em>원</em></div></div>
+      </div>
+
+      <div class="bep-row">
+        <div class="field" style="max-width:190px">
+          <label for="bep-days">월 영업일수</label>
+          <div class="unit-input"><input id="bep-days" data-bep="days" type="number" min="1" max="31" step="1" inputmode="numeric"><em>일</em></div>
+        </div>
+        <div class="chips">
+          <button class="chip tiny" data-act="bep-days" data-n="22">22일</button>
+          <button class="chip tiny" data-act="bep-days" data-n="26">26일</button>
+          <button class="chip tiny" data-act="bep-days" data-n="30">30일</button>
+        </div>
+        <span class="total-chip">월 고정비 합계<b id="fx-total">—</b></span>
+        <div class="chips" id="vat-chips-bep">
+          <button class="chip" data-vat="incl">부가세 포함 10%</button>
+          <button class="chip" data-vat="none">간이·면세</button>
+        </div>
+      </div>
+
+      <div class="bep-mode chips" id="bep-mode-chips">
+        <button class="chip" data-act="bep-mode" data-mode="menu"><svg class="ico ico-sm" aria-hidden="true"><use href="#i-target"/></svg>주력 메뉴 기준</button>
+        <button class="chip" data-act="bep-mode" data-mode="direct"><svg class="ico ico-sm" aria-hidden="true"><use href="#i-pencil"/></svg>직접 입력(객단가·원가율)</button>
+      </div>
+
+      <div class="chips bep-menu-chips" id="bep-menu-chips"></div>
+
+      <div class="direct-grid" id="bep-direct" hidden>
+        <div class="field"><label for="bep-avg-price">평균 객단가</label><div class="unit-input"><input id="bep-avg-price" type="number" min="0" step="100" inputmode="numeric"><em>원</em></div></div>
+        <div class="field"><label for="bep-avg-rate">평균 원가율</label><div class="unit-input"><input id="bep-avg-rate" type="number" min="0" max="100" step="0.1" inputmode="decimal"><em>%</em></div></div>
+      </div>
+
+      <div class="bep-results">
+        <div class="bep-card"><span>1개 공헌이익</span><b id="bep-contrib">—</b><small>판매가(부가세 제외) − 원가</small></div>
+        <div class="bep-card highlight"><span>월 손익분기 판매량</span><b id="bep-monthly">—</b><small>이만큼 팔면 본전</small></div>
+        <div class="bep-card highlight"><span>하루 판매량</span><b id="bep-daily">—</b><small id="bep-daily-sub">영업일 기준</small></div>
+        <div class="bep-card"><span>월 필요 매출</span><b id="bep-revenue">—</b><small>판매가 기준</small></div>
+      </div>
+      <p class="bep-note" id="bep-note"></p>
+    </div>
+  </section>
+
+  <!-- ========== 4. 인쇄·기록 파일 ========== -->
+  <section class="panel" id="panel-print" data-panel="print">
+    <div class="panel-head">
+      <h2>원가표 인쇄·기록 파일</h2>
+      <p>A4 한 장으로 뽑아 벽에 붙이거나, 엑셀(CSV)로 열고, 기록 파일 하나로 통째로 저장해 두세요. 모든 자료는 이 브라우저에만 저장됩니다.</p>
+    </div>
+
+    <div class="print-toolbar">
+      <button class="btn primary" data-act="print"><svg class="ico" aria-hidden="true"><use href="#i-printer"/></svg>A4로 인쇄</button>
+      <button class="btn ghost" data-act="csv"><svg class="ico" aria-hidden="true"><use href="#i-spreadsheet"/></svg>엑셀(CSV) 내보내기</button>
+      <button class="btn ghost" data-act="backup"><svg class="ico" aria-hidden="true"><use href="#i-save"/></svg>전체 기록 파일로 저장</button>
+      <button class="btn ghost" data-act="restore-btn"><svg class="ico" aria-hidden="true"><use href="#i-folder-open"/></svg>저장한 파일 다시 불러오기</button>
+      <button class="btn ghost" data-act="reset"><svg class="ico" aria-hidden="true"><use href="#i-rotate"/></svg>샘플로 초기화</button>
+      <input id="restore-file" type="file" accept="application/json,.json" hidden>
+    </div>
+    <p class="print-guide">인쇄는 A4 세로로 요약표와 메뉴별 상세를 담습니다(메뉴 수에 따라 1~2장). 인쇄 창에서 <b>배경 그래픽</b>을 켜면 강조 색이 그대로 나옵니다.</p>
+
+    <div class="print-preview">
+      <div class="print-sheet" id="print-sheet"></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="app-footer">
+  데이터는 이 브라우저(localStorage)에만 저장됩니다 · 인터넷 없이도 작동합니다 · 레시피 원가 계산기
+</footer>
+
+<div class="toast" id="toast" hidden></div>
+
+<!-- 확인 모달 — window.confirm()/alert() 대신 앱 안에서 직접 묻는다 -->
+<div class="modal-back" id="ask-back" hidden>
+  <div class="modal" id="ask-modal" role="dialog" aria-modal="true" aria-labelledby="ask-title" aria-describedby="ask-msg">
+    <h3 id="ask-title">확인</h3>
+    <p id="ask-msg"></p>
+    <div class="modal-actions">
+      <button type="button" class="btn ghost" id="ask-extra" hidden></button>
+      <button type="button" class="btn ghost" id="ask-cancel">취소</button>
+      <button type="button" class="btn danger" id="ask-ok">삭제</button>
+    </div>
+  </div>
+</div>
+
+<!-- 분류 관리 모달 — 분류 추가·이름 수정·아이콘 고르기·삭제 (앱 자체 HTML, window.confirm 미사용) -->
+<div class="modal-back" id="cat-back" hidden>
+  <div class="modal cat-modal" id="cat-modal" role="dialog" aria-modal="true" aria-labelledby="cat-title">
+    <div class="cat-modal-head">
+      <h3 id="cat-title">분류 관리</h3>
+      <button type="button" class="icon-btn" id="cat-close" data-act="cat-close" aria-label="분류 관리 닫기" title="닫기"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button>
+    </div>
+    <p class="cat-modal-desc">이름과 아이콘을 고치거나 새 분류를 더할 수 있습니다. 분류를 지우면 그 분류의 메뉴는 남은 첫 번째 분류로 옮겨집니다.</p>
+    <div class="cat-list" id="cat-list"></div>
+    <p class="cat-min-note" id="cat-min-note" hidden>분류는 최소 1개가 있어야 합니다.</p>
+    <div class="cat-add">
+      <h4>새 분류 추가</h4>
+      <div class="cat-add-row">
+        <input id="cat-new-name" type="text" maxlength="12" placeholder="예: 선물세트" aria-label="새 분류 이름" autocomplete="off">
+        <button type="button" class="btn primary small" id="cat-add-btn" data-act="cat-add">추가</button>
+      </div>
+      <div class="cat-icons" id="cat-new-icons" role="group" aria-label="새 분류 아이콘"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+'use strict';
+(function(){
+/* =========================================================
+   0. 공통 유틸
+   ========================================================= */
+const LS_KEY = 'cost_calc_v1';
+const UI_KEY = 'cost_calc_ui_v1';          // 화면 안내(예시 메뉴 바) 닫음 여부 — 메뉴·재료 데이터와 따로 저장
+/* 기본 예시(샘플) 메뉴 5개 · 기본 재료·포장재 18종 — [예시 비우기]는 이 항목만 지우고 직접 만든 것은 남긴다 */
+const SAMPLE_MENU_IDS = ['menu_americano', 'menu_latte', 'menu_saltbread', 'menu_cake', 'menu_candle'];
+const SAMPLE_MAT_IDS = [
+  'm_bean', 'm_milk', 'm_cream', 'm_syrup', 'm_flour', 'm_butter', 'm_sugar', 'm_salt', 'm_yeast',
+  'm_straw', 'm_wax', 'm_frag', 'm_cup', 'm_lid', 'm_bag', 'm_sticker', 'm_cakebox', 'm_glass'
+];
+/* 기본 분류 4개 — categories가 없던 예전 저장 자료도 이 4개로 맞춘다 */
+const DEFAULT_CATS = [
+  {id:'drink',   name:'음료',      icon:'coffee'},
+  {id:'bakery',  name:'베이커리',  icon:'croissant'},
+  {id:'dessert', name:'디저트',    icon:'cake'},
+  {id:'craft',   name:'공방·기타', icon:'gift'}
+];
+/* 분류에 고를 수 있는 아이콘 — 모두 앱 안 SVG 심볼 */
+const CAT_ICONS = [
+  {id:'coffee',    name:'음료'},
+  {id:'cup',       name:'컵'},
+  {id:'croissant', name:'베이커리'},
+  {id:'cake',      name:'디저트'},
+  {id:'gift',      name:'선물'},
+  {id:'tag',       name:'태그'},
+  {id:'utensils',  name:'식기'},
+  {id:'package',   name:'포장'}
+];
+const CAT_ICON_MAP = {};
+CAT_ICONS.forEach(c => { CAT_ICON_MAP[c.id] = c; });
+const CAT_MAX = 12;   /* 분류는 12개까지 — 필터 줄이 너무 길어지지 않게 */
+function defaultCategories(){ return DEFAULT_CATS.map(c => ({id:c.id, name:c.name, icon:c.icon})); }
+const CAT_LABEL = {};
+function rebuildCatLabels(cats){
+  Object.keys(CAT_LABEL).forEach(k => { delete CAT_LABEL[k]; });
+  (cats || (state && state.categories) || []).forEach(c => { CAT_LABEL[c.id] = c.name; });
+}
+const UNITS = [
+  {id:'kg', label:'kg', base:'g',  mult:1000},
+  {id:'g',  label:'g',  base:'g',  mult:1},
+  {id:'L',  label:'L',  base:'ml', mult:1000},
+  {id:'ml', label:'ml', base:'ml', mult:1},
+  {id:'ea', label:'개', base:'ea', mult:1}
+];
+const UNIT_MAP = {};
+UNITS.forEach(u => UNIT_MAP[u.id] = u);
+
+const $  = (s, r) => (r || document).querySelector(s);
+const $$ = (s, r) => Array.prototype.slice.call((r || document).querySelectorAll(s));
+
+function num(v){
+  if(typeof v === 'number') return isFinite(v) ? v : 0;
+  const n = parseFloat(String(v == null ? '' : v).replace(/,/g, ''));
+  return isFinite(n) ? n : 0;
+}
+function fmt(n, digits){
+  const d = digits == null ? 0 : digits;
+  return Number(num(n)).toLocaleString('ko-KR', {minimumFractionDigits:0, maximumFractionDigits:d});
+}
+function fmtW(n){ return fmt(n) + '원'; }
+function fmt2(n){
+  const v = num(n);
+  if(v === 0) return '0';
+  if(Math.abs(v) >= 100) return fmt(v, Math.abs(v) >= 1000 ? 0 : 1);
+  return fmt(v, 2);
+}
+function pct(n){ return (Math.round(num(n) * 10) / 10).toFixed(1) + '%'; }
+function unitLabel(u){ return u === 'ea' ? '개' : u; }
+function esc(s){
+  return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+function escAttr(s){ return esc(s); }
+/* 선형 SVG 아이콘 — <svg><use href="#i-이름"/></svg> (sprite는 head 아래 .svg-sprite) */
+function ico(name, cls){
+  return '<svg class="ico' + (cls ? ' ' + cls : '') + '" aria-hidden="true"><use href="#i-' + name + '"/></svg>';
+}
+function clone(o){ return JSON.parse(JSON.stringify(o)); }
+function uid(p){ return p + Math.random().toString(36).slice(2, 9); }
+function clamp(n, a, b){ return Math.min(Math.max(n, a), b); }
+
+let toastTimer = null;
+function toast(msg){
+  const t = $('#toast');
+  t.textContent = msg;
+  t.hidden = false;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { t.hidden = true; }, 2400);
+}
+
+/* =========================================================
+   0-1. 확인 모달 (window.confirm 대체)
+   앱 내부 뷰어·안드로이드 WebView에서는 window.confirm()이 막혀 false만 돌아오므로,
+   확인이 필요한 동작(메뉴·재료 삭제, 예시 비우기, 샘플 초기화)은 이 모달로 묻는다.
+   ========================================================= */
+let askOnOk = null;
+let askOnExtra = null;   /* 3번째 선택지(예: 예시 메뉴만 비우기) */
+let askPrevFocus = null;
+function askIsOpen(){
+  const b = $('#ask-back');
+  return !!(b && !b.hidden);
+}
+function askConfirm(opts, onOk){
+  const back = $('#ask-back');
+  if(!back){ if(onOk) onOk(); return; }   /* 모달이 없으면 막지 않고 진행 */
+  askOnOk = onOk || null;
+  askOnExtra = opts.onExtra || null;
+  askPrevFocus = document.activeElement;
+  $('#ask-title').textContent = opts.title || '확인';
+  $('#ask-msg').textContent = opts.message || '';
+  const ok = $('#ask-ok'), cancel = $('#ask-cancel'), extra = $('#ask-extra');
+  ok.textContent = opts.okText || '확인';
+  cancel.textContent = opts.cancelText || '취소';
+  ok.className = 'btn ' + (opts.danger ? 'danger' : 'primary');
+  if(extra){
+    extra.hidden = !opts.extraText;
+    extra.textContent = opts.extraText || '';
+    extra.className = 'btn ' + (opts.extraClass || 'ghost');
+  }
+  back.hidden = false;
+  document.body.classList.add('ask-open');   /* 뒤 화면 스크롤 멈춤 */
+  const focusEl = opts.danger ? cancel : ok;   /* 지우는 일은 [취소]에 먼저 커서 */
+  setTimeout(() => { try{ focusEl.focus(); }catch(e){} }, 30);
+}
+function closeAsk(run, useExtra){
+  const back = $('#ask-back');
+  if(!back || back.hidden) return;
+  back.hidden = true;
+  document.body.classList.remove('ask-open');
+  const fnOk = askOnOk, fnExtra = askOnExtra;
+  askOnOk = null;
+  askOnExtra = null;
+  const prev = askPrevFocus;
+  askPrevFocus = null;
+  if(prev && prev.focus){ try{ prev.focus(); }catch(e){} }
+  if(run){
+    if(useExtra && fnExtra) fnExtra();
+    else if(!useExtra && fnOk) fnOk();
+  }
+}
+
+/* =========================================================
+   1. 기본 데이터 (전부 범용 샘플 · 회사 자료 없음)
+   ========================================================= */
+function defaultState(){
+  return {
+    v: 1,
+    categories: defaultCategories(),
+    materials: [
+      {id:'m_bean',    name:'에스프레소 원두',  cat:'ing', pUnit:'kg', pQty:1,    pPrice:30000,  density:null},
+      {id:'m_milk',    name:'우유',             cat:'ing', pUnit:'L',  pQty:1,    pPrice:2400,   density:1.03},
+      {id:'m_cream',   name:'생크림',           cat:'ing', pUnit:'L',  pQty:1,    pPrice:5000,   density:1.03},
+      {id:'m_syrup',   name:'바닐라 시럽',      cat:'ing', pUnit:'L',  pQty:1,    pPrice:13800,  density:1.38},
+      {id:'m_flour',   name:'강력분',           cat:'ing', pUnit:'kg', pQty:1,    pPrice:1200,   density:null},
+      {id:'m_butter',  name:'버터',             cat:'ing', pUnit:'kg', pQty:1,    pPrice:12000,  density:null},
+      {id:'m_sugar',   name:'설탕',             cat:'ing', pUnit:'kg', pQty:1,    pPrice:1500,   density:null},
+      {id:'m_salt',    name:'소금',             cat:'ing', pUnit:'kg', pQty:1,    pPrice:800,    density:null},
+      {id:'m_yeast',   name:'이스트',           cat:'ing', pUnit:'kg', pQty:1,    pPrice:6000,   density:null},
+      {id:'m_straw',   name:'딸기',             cat:'ing', pUnit:'kg', pQty:1,    pPrice:15000,  density:null},
+      {id:'m_wax',     name:'소이왁스',         cat:'ing', pUnit:'kg', pQty:1,    pPrice:15000,  density:null},
+      {id:'m_frag',    name:'프래그런스',       cat:'ing', pUnit:'ml', pQty:100,  pPrice:8000,   density:0.95},
+      {id:'m_cup',     name:'테이크아웃 컵',    cat:'pkg', pUnit:'ea', pQty:1000, pPrice:120000, density:null},
+      {id:'m_lid',     name:'컵 뚜껑',          cat:'pkg', pUnit:'ea', pQty:1000, pPrice:40000,  density:null},
+      {id:'m_bag',     name:'포장 봉투',        cat:'pkg', pUnit:'ea', pQty:500,  pPrice:15000,  density:null},
+      {id:'m_sticker', name:'브랜드 스티커',    cat:'pkg', pUnit:'ea', pQty:1000, pPrice:10000,  density:null},
+      {id:'m_cakebox', name:'케이크 박스(1호)', cat:'pkg', pUnit:'ea', pQty:100,  pPrice:90000,  density:null},
+      {id:'m_glass',   name:'유리컵(캔들용)',   cat:'pkg', pUnit:'ea', pQty:50,   pPrice:75000,  density:null}
+    ],
+    menus: [
+      {id:'menu_americano', name:'아메리카노', cat:'drink', unit:'잔', batchQty:1, price:3500, items:[
+        {matId:'m_bean', qty:18, loss:0, unit:'g'},
+        {matId:'m_cup',  qty:1,  loss:0, unit:'ea'},
+        {matId:'m_lid',  qty:1,  loss:0, unit:'ea'}
+      ]},
+      /* 카페 음료는 1잔 = 1회 생산(원두 1샷 18g) 기준 — 1개 원가 1,080원 유지 */
+      {id:'menu_latte', name:'카페라떼', cat:'drink', unit:'잔', batchQty:1, price:4500, items:[
+        {matId:'m_bean',  qty:18,  loss:0, unit:'g'},
+        {matId:'m_milk',  qty:150, loss:0, unit:'ml'},
+        {matId:'m_syrup', qty:2,   loss:0, unit:'g'},
+        {matId:'m_cup',   qty:1,   loss:0, unit:'ea'},
+        {matId:'m_lid',   qty:1,   loss:0, unit:'ea'}
+      ]},
+      {id:'menu_saltbread', name:'소금빵', cat:'bakery', unit:'개', batchQty:12, price:3800, items:[
+        {matId:'m_flour',   qty:1000, loss:3, unit:'g'},
+        {matId:'m_butter',  qty:300,  loss:0, unit:'g'},
+        {matId:'m_sugar',   qty:60,   loss:0, unit:'g'},
+        {matId:'m_salt',    qty:18,   loss:0, unit:'g'},
+        {matId:'m_yeast',   qty:12,   loss:0, unit:'g'},
+        {matId:'m_milk',    qty:500,  loss:0, unit:'ml'},
+        {matId:'m_bag',     qty:12,   loss:0, unit:'ea'},
+        {matId:'m_sticker', qty:12,   loss:0, unit:'ea'}
+      ]},
+      {id:'menu_cake', name:'생크림 케이크', cat:'dessert', unit:'개', batchQty:1, price:32000, items:[
+        {matId:'m_cream',   qty:500, loss:0, unit:'ml'},
+        {matId:'m_flour',   qty:250, loss:0, unit:'g'},
+        {matId:'m_sugar',   qty:150, loss:0, unit:'g'},
+        {matId:'m_butter',  qty:100, loss:0, unit:'g'},
+        {matId:'m_straw',   qty:300, loss:0, unit:'g'},
+        {matId:'m_cakebox', qty:1,   loss:0, unit:'ea'},
+        {matId:'m_sticker', qty:1,   loss:0, unit:'ea'}
+      ]},
+      {id:'menu_candle', name:'소이 캔들 200g', cat:'craft', unit:'개', batchQty:6, price:18000, items:[
+        {matId:'m_wax',     qty:1200, loss:2, unit:'g'},
+        {matId:'m_frag',    qty:60,   loss:0, unit:'ml'},
+        {matId:'m_glass',   qty:6,    loss:0, unit:'ea'},
+        {matId:'m_sticker', qty:6,    loss:0, unit:'ea'}
+      ]}
+    ],
+    settings: {
+      marginTarget: 65,
+      vatMode: 'incl',
+      broker: 12.5,
+      pay: 3,
+      fee: 2500,
+      bep: {rent:1500000, maint:200000, labor:2000000, etc:300000, days:30, mode:'menu', menuId:'menu_americano', avgPrice:8000, avgCostRate:30}
+    },
+    activeMenuId: 'menu_americano',
+    activeCat: 'all'
+  };
+}
+
+/* =========================================================
+   2. 상태 불러오기/저장
+   ========================================================= */
+/* 저장된 분류 목록 정리 — 이름 없는 항목은 버리고, 아이콘이 없으면 tag, 목록이 비면 기본 4개 */
+function normalizeCategories(raw){
+  const out = [], seen = {};
+  (Array.isArray(raw) ? raw : []).forEach((c) => {
+    if(!c || typeof c !== 'object') return;
+    let id = String(c.id == null ? '' : c.id).trim().replace(/[^\w-]/g, '');
+    if(!id) id = uid('cat_');
+    const name = String(c.name == null ? '' : c.name).trim().slice(0, 12);
+    if(!name || seen[id]) return;
+    seen[id] = true;
+    out.push({id:id, name:name, icon: CAT_ICON_MAP[c.icon] ? c.icon : 'tag'});
+  });
+  return out.length ? out : defaultCategories();
+}
+/* 메뉴의 분류 id — 예전 자료의 etc는 공방·기타(craft)로, 모르는 값은 null */
+function catIdIn(id, cats){
+  const raw = String(id == null ? '' : id);
+  if(cats.some(c => c.id === raw)) return raw;
+  if(raw === 'etc' && cats.some(c => c.id === 'craft')) return 'craft';
+  return null;
+}
+function normalize(s){
+  if(!s || typeof s !== 'object') return null;
+  if(!Array.isArray(s.materials) || !Array.isArray(s.menus)) return null;
+  const def = defaultState();
+  s.categories = normalizeCategories(s.categories);
+  rebuildCatLabels(s.categories);
+  s.settings = Object.assign({}, def.settings, s.settings || {});
+  s.settings.bep = Object.assign({}, def.settings.bep, (s.settings || {}).bep || {});
+  s.v = 1;
+  s.materials = s.materials.filter(m => m && m.id && m.name != null).map(m => ({
+    id:String(m.id),
+    name:String(m.name),
+    cat: m.cat === 'pkg' ? 'pkg' : 'ing',
+    pUnit: UNIT_MAP[m.pUnit] ? m.pUnit : 'ea',
+    pQty: num(m.pQty),
+    pPrice: num(m.pPrice),
+    density: (m.density == null || m.density === '') ? null : num(m.density)
+  }));
+  s.menus = s.menus.filter(m => m && m.id).map(m => ({
+    id:String(m.id),
+    name:String(m.name == null ? '' : m.name),
+    cat: catIdIn(m.cat, s.categories) || s.categories[0].id,
+    unit: m.unit === '잔' ? '잔' : '개',
+    batchQty: num(m.batchQty),
+    price: num(m.price),
+    dvPrice: (m.dvPrice == null ? null : num(m.dvPrice)),
+    items: Array.isArray(m.items) ? m.items.filter(it => it && it.matId).map(it => ({
+      matId:String(it.matId),
+      qty: num(it.qty),
+      loss: num(it.loss),
+      unit: (it.unit === 'g' || it.unit === 'ml' || it.unit === 'ea') ? it.unit : null
+    })) : []
+  }));
+  if(s.activeCat == null || !(s.activeCat === 'all' || catIdIn(s.activeCat, s.categories))) s.activeCat = 'all';
+  if(!s.activeMenuId || !s.menus.some(m => m.id === s.activeMenuId)) s.activeMenuId = s.menus.length ? s.menus[0].id : null;
+  if(!s.settings.bep.menuId || !s.menus.some(m => m.id === s.settings.bep.menuId)) s.settings.bep.menuId = s.menus.length ? s.menus[0].id : null;
+  return s;
+}
+function loadState(){
+  try{
+    const raw = localStorage.getItem(LS_KEY);
+    if(!raw) return null;
+    return normalize(JSON.parse(raw));
+  }catch(e){ return null; }
+}
+let state = loadState() || defaultState();
+rebuildCatLabels();   /* 기본값으로 시작해도 분류 이름 표가 채워지게 */
+let matSearch = '';
+let matFilter = 'all';
+let matDraft = {cat:'ing', unit:'kg', density:1};
+
+let saveTimer = null;
+function save(){
+  try{
+    localStorage.setItem(LS_KEY, JSON.stringify(state));
+    const b = $('#save-badge');
+    b.innerHTML = ico('check', 'ico-sm') + ' 저장됨';
+    b.classList.add('flash');
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(() => {
+      b.innerHTML = ico('check', 'ico-sm') + ' 자동 저장';
+      b.classList.remove('flash');
+    }, 1200);
+  }catch(e){ /* 저장 불가(사생활 모드 등)여도 계산은 계속 */ }
+}
+
+/* =========================================================
+   2-1. 예시 메뉴 안내 바 (비우기 / 닫기)
+   ========================================================= */
+function loadUiState(){
+  try{
+    const o = JSON.parse(localStorage.getItem(UI_KEY) || 'null');
+    return (o && typeof o === 'object') ? o : {};
+  }catch(e){ return {}; }
+}
+let uiState = loadUiState();
+function saveUiState(){
+  try{ localStorage.setItem(UI_KEY, JSON.stringify(uiState)); }catch(e){ /* 사생활 모드 등 */ }
+}
+function sampleMenusLeft(){
+  return state.menus.filter(m => SAMPLE_MENU_IDS.indexOf(m.id) >= 0).length;
+}
+function sampleMatsLeft(){
+  return state.materials.filter(m => SAMPLE_MAT_IDS.indexOf(m.id) >= 0).length;
+}
+/* 닫거나 비운 적이 없고, 남은 예시 데이터가 있을 때만 안내 바를 보인다 */
+function syncSampleBar(){
+  const bar = $('#sample-bar');
+  if(!bar) return;
+  const left = sampleMenusLeft(), mats = sampleMatsLeft();
+  bar.hidden = !!(uiState.sampleBannerDismissed || (left <= 0 && mats <= 0));
+  const btn = bar.querySelector('[data-act="clear-sample"]');
+  if(btn){
+    const lab = (left > 0 && mats > 0) ? '예시 메뉴 ' + left + '개와 기본 재료 ' + mats + '종 비우기'
+              : left > 0 ? '예시 메뉴 ' + left + '개 비우기'
+              : '기본 재료 ' + mats + '종 비우기';
+    btn.setAttribute('aria-label', lab);
+    btn.title = lab;
+  }
+}
+/* [예시 비우기] — 예시 메뉴만 / 기본 재료까지 골라서 빤다. 직접 만든 메뉴·재료는 남긴다 */
+function clearSampleMenus(){
+  const n = sampleMenusLeft(), mats = sampleMatsLeft();
+  if(n <= 0 && mats <= 0){ syncSampleBar(); return; }
+  const what = (n > 0 && mats > 0) ? '예시 메뉴 ' + n + '개와 기본 재료 단가표 ' + mats + '종이'
+             : n > 0 ? '예시 메뉴 ' + n + '개가'
+             : '기본 재료 단가표 ' + mats + '종이';
+  askConfirm({
+    title: '예시 데이터 비우기',
+    message: what + ' 들어 있습니다.\n어디까지 비울까요? 직접 추가하신 메뉴·재료는 그대로 남습니다.',
+    okText: (n > 0 && mats > 0) ? '재료까지 전부 비우기' : n > 0 ? '예시 메뉴 비우기' : '기본 재료 비우기',
+    danger: true,
+    extraText: (n > 0 && mats > 0) ? '예시 메뉴만 비우기' : '', extraClass: 'ghost',
+    onExtra: function(){ doClearSample(false); }
+  }, function(){
+    doClearSample(mats > 0);
+  });
+}
+function doClearSample(withMats){
+  const n = sampleMenusLeft();
+  state.menus = state.menus.filter(m => SAMPLE_MENU_IDS.indexOf(m.id) < 0);
+  /* 직접 만든 메뉴가 쓰고 있는 기본 재료는 레시피가 비지 않게 남긴다 */
+  const used = {};
+  state.menus.forEach(m => (m.items || []).forEach(it => { used[it.matId] = true; }));
+  let removedMats = 0;
+  if(withMats){
+    const before = state.materials.length;
+    state.materials = state.materials.filter(mt => SAMPLE_MAT_IDS.indexOf(mt.id) < 0 || used[mt.id]);
+    removedMats = before - state.materials.length;
+  }
+  const keptMats = withMats ? state.materials.filter(mt => SAMPLE_MAT_IDS.indexOf(mt.id) >= 0).length : 0;
+  if(!state.menus.some(m => m.id === state.activeMenuId)) state.activeMenuId = state.menus.length ? state.menus[0].id : null;
+  if(!state.menus.some(m => m.id === state.settings.bep.menuId)) state.settings.bep.menuId = state.menus.length ? state.menus[0].id : null;
+  state.activeCat = 'all';
+  uiState.sampleBannerDismissed = true;
+  saveUiState();
+  save();
+  renderAll();
+  if(withMats){
+    toast('예시 메뉴 ' + n + '개와 기본 재료 ' + removedMats + '종을 비웠습니다.'
+      + (keptMats ? ' 직접 만든 메뉴에 쓰인 기본 재료 ' + keptMats + '종은 남겼습니다.' : ''));
+  }else{
+    toast('예시 메뉴 ' + n + '개를 비웠습니다. 재료 단가표는 그대로 있습니다.');
+  }
+  if(!state.menus.length){
+    const nb = document.querySelector('#editor-card [data-act="new-menu"]');
+    if(nb) nb.focus();
+  }
+}
+/* [닫기] — 예시 메뉴는 그대로 두고 안내 바만 닫는다 */
+function dismissSampleBar(){
+  uiState.sampleBannerDismissed = true;
+  saveUiState();
+  syncSampleBar();
+  toast('안내만 닫았습니다. 예시 메뉴는 그대로 있습니다.');
+}
+
+/* =========================================================
+   3. 계산
+   ========================================================= */
+function getMat(id){ return state.materials.find(m => m.id === id) || null; }
+function currentMenu(){ return state.menus.find(m => m.id === state.activeMenuId) || null; }
+function densityOf(m){
+  const d = num(m && m.density);
+  return d > 0 ? d : 1;
+}
+/* 구매 단위 → 기준 단위(g/ml/개) 단가 */
+function matUnitInfo(m){
+  const u = UNIT_MAP[m.pUnit] || UNIT_MAP.ea;
+  const baseQty = num(m.pQty) * u.mult;
+  const cost = baseQty > 0 ? num(m.pPrice) / baseQty : 0;
+  return {base:u.base, baseQty:baseQty, cost:cost};
+}
+/* 레시피 한 줄 계산 — 액체는 비중으로 g↔ml 환산 */
+function calcItem(it, mat){
+  const u = matUnitInfo(mat);
+  const qty = num(it.qty);
+  const loss = num(it.loss);
+  let unit = u.base;
+  if(u.base !== 'ea'){
+    if(it.unit === 'g' || it.unit === 'ml') unit = it.unit;
+    else unit = u.base;
+  }
+  let baseQty = qty; // 재료 기준 단위(g 또는 ml 또는 개)로 환산한 양
+  let converted = false;
+  if(u.base === 'ml' && unit === 'g'){
+    baseQty = qty / densityOf(mat);   // g ÷ (g/ml) = ml
+    converted = true;
+  }else if(u.base === 'g' && unit === 'ml'){
+    baseQty = qty * densityOf(mat);   // ml × (g/ml) = g
+    converted = true;
+  }
+  const cost = baseQty * (1 + loss / 100) * u.cost;
+  return {mat:mat, qty:qty, loss:loss, unit:unit, base:u.base, baseQty:baseQty,
+          unitCost:u.cost, cost:cost, converted:converted};
+}
+function calcMenu(menu){
+  const rows = [];
+  let batchCost = 0, ingCost = 0, pkgCost = 0;
+  (menu.items || []).forEach(it => {
+    const mat = getMat(it.matId);
+    if(!mat) return;
+    const r = calcItem(it, mat);
+    rows.push(r);
+    batchCost += r.cost;
+    if(mat.cat === 'pkg') pkgCost += r.cost; else ingCost += r.cost;
+  });
+  const batchQty = Math.max(0, num(menu.batchQty));
+  const unitCost = batchQty > 0 ? batchCost / batchQty : 0;
+  const price = num(menu.price);
+  return {
+    rows:rows, batchCost:batchCost, ingCost:ingCost, pkgCost:pkgCost,
+    batchQty:batchQty, unitCost:unitCost, price:price,
+    costRate: price > 0 ? (unitCost / price) * 100 : 0,
+    unitMargin: price - unitCost,
+    batchMargin: (price - unitCost) * batchQty
+  };
+}
+function recommendPrice(unitCost, targetPct){
+  const c = num(unitCost);
+  if(c <= 0) return 0;
+  const t = clamp(num(targetPct), 0, 95);
+  const raw = c / (1 - t / 100);
+  // 부동소수점 오차로 20,000.0000001 같은 값이 한 칸 더 올라가지 않게 보정
+  return Math.ceil((raw - 1e-6) / 100) * 100; // 100원 단위 올림
+}
+function vatSplit(gross, mode){
+  const g = Math.max(0, num(gross));
+  if(mode === 'incl'){
+    const supply = g / 1.1;
+    return {supply:supply, vat:g - supply};
+  }
+  return {supply:g, vat:0};
+}
+
+/* =========================================================
+   4. 화면 — 탭 / 메뉴 고르기
+   ========================================================= */
+function switchTab(id){
+  $$('#tabbar .tab').forEach(b => b.classList.toggle('active', b.dataset.tab === id));
+  $$('[data-panel]').forEach(p => p.classList.toggle('active', p.dataset.panel === id));
+  if(id === 'print') renderPrint();
+}
+
+function renderCatTabs(){
+  const counts = {};
+  state.menus.forEach(m => { counts[m.cat] = (counts[m.cat] || 0) + 1; });
+  const html = [{id:'all', name:'전체', icon:''}].concat(state.categories).map(c => {
+    const n = c.id === 'all' ? state.menus.length : (counts[c.id] || 0);
+    return '<button class="chip' + (state.activeCat === c.id ? ' on' : '') + '" data-act="cat" data-cat="' + escAttr(c.id) + '" role="tab">'
+      + (c.icon ? ico(c.icon, 'ico-sm') + ' ' : '') + esc(c.name) + ' <span class="count">' + n + '</span></button>';
+  }).join('');
+  $('#cat-tabs').innerHTML = html;
+}
+/* 메뉴 편집기의 분류 선택 칩 — state.categories와 항상 같은 순서·이름 */
+function menuCatChipsHTML(selected){
+  return state.categories.map(c =>
+    '<button type="button" class="chip' + (selected === c.id ? ' on' : '') + '" data-act="menu-cat" data-cat="' + escAttr(c.id) + '">'
+    + ico(c.icon, 'ico-sm') + ' ' + esc(c.name) + '</button>').join('');
+}
+
+/* =========================================================
+   4-1. 분류 관리 모달 — 추가 · 이름 수정 · 아이콘 · 삭제
+   ========================================================= */
+let catIconOpen = null;       /* 아이콘 고르기 펼친 분류 id */
+let catPendingDelete = null;  /* 삭제 확인 중인 분류 id */
+let catDraftIcon = 'tag';     /* 새 분류의 아이콘 */
+
+function catIsOpen(){
+  const b = $('#cat-back');
+  return !!(b && !b.hidden);
+}
+function catMenuCount(id){
+  return state.menus.filter(m => m.cat === id).length;
+}
+function catIconPickerHTML(id, current){
+  return '<div class="cat-icons" data-icons="' + escAttr(id) + '" role="group" aria-label="분류 아이콘">'
+    + CAT_ICONS.map(ic => '<button type="button" class="cat-icon-chip' + (ic.id === current ? ' on' : '') + '"'
+        + ' data-act="cat-icon-pick" data-id="' + escAttr(id) + '" data-icon="' + ic.id + '"'
+        + ' aria-pressed="' + (ic.id === current ? 'true' : 'false') + '" aria-label="' + escAttr(ic.name) + '" title="' + escAttr(ic.name) + '">'
+        + ico(ic.id) + '<span>' + esc(ic.name) + '</span></button>').join('')
+    + '</div>';
+}
+function catRowHTML(c, total){
+  const n = catMenuCount(c.id);
+  const first = state.categories.filter(x => x.id !== c.id)[0];
+  let h = '<div class="cat-row" data-cat-row="' + escAttr(c.id) + '">'
+    + '<button type="button" class="cat-icon-btn" data-act="cat-icon" data-id="' + escAttr(c.id) + '"'
+    +   ' aria-label="' + escAttr(c.name) + ' 아이콘 고르기" aria-expanded="' + (catIconOpen === c.id ? 'true' : 'false') + '">'
+    +   ico(c.icon, 'ico-lg') + '</button>'
+    + '<input type="text" class="cat-name-input" data-act="cat-name" data-id="' + escAttr(c.id) + '" value="' + escAttr(c.name) + '"'
+    +   ' maxlength="12" aria-label="' + escAttr(c.name) + ' 분류 이름" autocomplete="off">'
+    + '<span class="cat-count">' + (n ? '메뉴 ' + n + '개' : '메뉴 없음') + '</span>'
+    + '<button type="button" class="icon-btn danger" data-act="cat-del" data-id="' + escAttr(c.id) + '"'
+    +   ' aria-label="' + escAttr(c.name) + ' 분류 삭제" title="' + (total > 1 ? '분류 삭제' : '분류는 최소 1개가 있어야 합니다') + '"'
+    +   (total > 1 ? '' : ' disabled') + '>' + ico('trash') + '</button>'
+    + '</div>';
+  if(catIconOpen === c.id) h += catIconPickerHTML(c.id, c.icon);
+  if(catPendingDelete === c.id){
+    h += '<div class="cat-confirm" id="cat-confirm">'
+      + '<p>' + (n
+          ? '‘' + esc(c.name) + '’ 분류를 지울까요? 이 분류의 메뉴 <b>' + n + '개</b>는 ‘' + esc(first ? first.name : '') + '’ 분류로 옮깁니다.'
+          : '‘' + esc(c.name) + '’ 분류를 지울까요?')
+      + '</p>'
+      + '<div class="cat-confirm-actions">'
+      +   '<button type="button" class="btn small ghost" data-act="cat-del-cancel">취소</button>'
+      +   '<button type="button" class="btn small danger" data-act="cat-del-ok" data-id="' + escAttr(c.id) + '">삭제</button>'
+      + '</div></div>';
+  }
+  return h;
+}
+function renderCatManager(){
+  const box = $('#cat-list');
+  if(!box) return;
+  box.innerHTML = state.categories.map(c => catRowHTML(c, state.categories.length)).join('');
+  const note = $('#cat-min-note');
+  if(note) note.hidden = state.categories.length > 1;
+  const nb = $('#cat-new-icons');
+  if(nb) nb.innerHTML = CAT_ICONS.map(ic => '<button type="button" class="cat-icon-chip' + (ic.id === catDraftIcon ? ' on' : '') + '"'
+    + ' data-act="cat-new-icon" data-icon="' + ic.id + '" aria-pressed="' + (ic.id === catDraftIcon ? 'true' : 'false') + '"'
+    + ' aria-label="' + escAttr(ic.name) + '" title="' + escAttr(ic.name) + '">' + ico(ic.id) + '<span>' + esc(ic.name) + '</span></button>').join('');
+  const addBtn = $('#cat-add-btn');
+  if(addBtn) addBtn.disabled = state.categories.length >= CAT_MAX;
+}
+function openCatManager(){
+  const back = $('#cat-back');
+  if(!back) return;
+  catIconOpen = null; catPendingDelete = null; catDraftIcon = 'tag';
+  const ni = $('#cat-new-name');
+  if(ni) ni.value = '';
+  renderCatManager();
+  back.hidden = false;
+  document.body.classList.add('ask-open');
+  setTimeout(() => { const el = $('#cat-new-name'); if(el) el.focus(); }, 40);
+}
+function closeCatManager(){
+  const back = $('#cat-back');
+  if(!back || back.hidden) return;
+  back.hidden = true;
+  catIconOpen = null; catPendingDelete = null;
+  document.body.classList.remove('ask-open');
+  const btn = document.querySelector('[data-act="cat-manage"]');
+  if(btn){ try{ btn.focus(); }catch(e){} }
+}
+/* 분류가 바뀌면 탭·메뉴 칩·편집기 분류 칩·인쇄표를 함께 맞춤 */
+function syncCategoryViews(){
+  rebuildCatLabels();
+  renderCatTabs();
+  renderMenuChips();
+  const m = currentMenu();
+  const box = $('#menu-cat-chips');
+  if(m && box) box.innerHTML = menuCatChipsHTML(m.cat);
+  renderPrint();
+  save();
+}
+function setCategoryName(id, raw, commit){
+  const c = state.categories.find(x => x.id === id);
+  if(!c) return false;
+  const name = String(raw == null ? '' : raw).trim().slice(0, 12);
+  if(!name){
+    if(commit) toast('분류 이름을 적어 주세요.');
+    return false;
+  }
+  if(state.categories.some(x => x.id !== id && x.name === name)){
+    if(commit) toast('같은 이름의 분류가 이미 있습니다.');
+    return false;
+  }
+  if(c.name === name) return true;
+  c.name = name;
+  syncCategoryViews();
+  return true;
+}
+function addCategory(){
+  const inp = $('#cat-new-name');
+  const name = (inp ? inp.value : '').trim().slice(0, 12);
+  if(!name){ toast('새 분류 이름을 적어 주세요.'); if(inp) inp.focus(); return; }
+  if(state.categories.some(c => c.name === name)){ toast('같은 이름의 분류가 이미 있습니다.'); if(inp) inp.focus(); return; }
+  if(state.categories.length >= CAT_MAX){ toast('분류는 ' + CAT_MAX + '개까지 만들 수 있습니다.'); return; }
+  state.categories.push({id:uid('cat_'), name:name, icon: CAT_ICON_MAP[catDraftIcon] ? catDraftIcon : 'tag'});
+  if(inp) inp.value = '';
+  catDraftIcon = 'tag';
+  syncCategoryViews();
+  renderCatManager();
+  toast('‘' + name + '’ 분류를 추가했습니다.');
+  const el = $('#cat-new-name'); if(el) el.focus();
+}
+/* 분류 삭제 — 그 분류의 메뉴는 남은 첫 번째 분류로 옮겨 메뉴 유실을 막다 */
+function deleteCategory(id){
+  const cat = state.categories.find(c => c.id === id);
+  if(!cat) return;
+  if(state.categories.length <= 1){ toast('분류는 최소 1개가 있어야 합니다.'); return; }
+  const target = state.categories.filter(c => c.id !== id)[0];
+  let moved = 0;
+  state.menus.forEach(m => { if(m.cat === id){ m.cat = target.id; moved++; } });
+  state.categories = state.categories.filter(c => c.id !== id);
+  if(state.activeCat === id) state.activeCat = 'all';
+  catPendingDelete = null;
+  catIconOpen = null;
+  syncCategoryViews();
+  renderEditor();
+  renderCatManager();
+  toast(moved
+    ? '‘' + cat.name + '’ 분류를 지우고 메뉴 ' + moved + '개를 ‘' + target.name + '’(으)로 옮겼습니다.'
+    : '‘' + cat.name + '’ 분류를 지웠습니다.');
+}
+
+function renderMenuChips(){
+  const list = state.menus.filter(m => state.activeCat === 'all' || m.cat === state.activeCat);
+  let html = list.map(m => {
+    const c = calcMenu(m);
+    return '<button class="menu-chip' + (m.id === state.activeMenuId ? ' on' : '') + '" data-act="pick-menu" data-id="' + escAttr(m.id) + '">'
+      + '<span class="mc-name">' + esc(m.name || '이름 없음') + '</span>'
+      + '<span class="mc-cost">' + (c.batchQty > 0 ? fmtW(c.unitCost) : '수량 미입력') + '</span></button>';
+  }).join('');
+  html += '<button class="menu-chip add" data-act="new-menu">' + ico('plus', 'mc-add-ico') + '새 메뉴</button>';
+  $('#menu-chips').innerHTML = html;
+}
+
+/* =========================================================
+   5. 화면 — 메뉴 편집기
+   ========================================================= */
+function rowHTML(r, i){
+  const mat = r.mat;
+  const u = r.unit;
+  const isLiquid = r.base === 'ml';
+  const metaBits = [];
+  metaBits.push(fmt2(r.unitCost) + '원/' + unitLabel(r.base));
+  if(isLiquid) metaBits.push('비중 ' + fmt2(densityOf(mat)));
+  let conv = '';
+  if(r.converted){
+    conv = '<span class="conv">≈ ' + fmt2(r.baseQty) + unitLabel(r.base) + '</span>';
+  }
+  const unitControl = isLiquid
+    ? '<button type="button" class="unit-toggle small" data-act="item-unit" data-i="' + i + '" title="g ↔ ml 바꾸기">' + (u === 'g' ? 'g' : 'ml') + '</button>'
+    : '<span class="u">' + unitLabel(r.base) + '</span>';
+  return '<div class="mrow" data-i="' + i + '">'
+    + '<div class="mname"><b>' + esc(mat.name) + '</b><span class="mmeta">' + esc(metaBits.join(' · ')) + '</span></div>'
+    + '<div class="mfield qty"><input type="number" min="0" step="any" inputmode="decimal" data-act="qty" data-i="' + i + '" value="' + num(r.qty) + '" aria-label="' + escAttr(mat.name) + ' 사용량">' + unitControl + '</div>'
+    + '<div class="mfield loss"><input type="number" min="0" step="any" inputmode="decimal" data-act="loss" data-i="' + i + '" value="' + num(r.loss) + '" aria-label="' + escAttr(mat.name) + ' 로스율"><span class="u">%</span></div>'
+    + '<div class="mcost"><b>' + fmtW(r.cost) + '</b>' + conv + '</div>'
+    + '<button type="button" class="icon-btn" data-act="del-item" data-i="' + i + '" title="빼기" aria-label="' + escAttr(mat.name) + ' 빼기">' + ico('x') + '</button>'
+    + '</div>';
+}
+
+function renderEditor(){
+  const card = $('#editor-card');
+  const m = currentMenu();
+  if(!m){
+    card.innerHTML = '<div class="mat-empty"><p style="margin-bottom:12px">메뉴가 없습니다.</p><button class="btn primary" data-act="new-menu">' + ico('plus') + '새 메뉴 만들기</button></div>';
+    return;
+  }
+  const ingRows = [], pkgRows = [];
+  (m.items || []).forEach((it, i) => {
+    const mat = getMat(it.matId);
+    if(!mat) return;
+    const html = rowHTML(calcItem(it, mat), i);
+    if(mat.cat === 'pkg') pkgRows.push(html); else ingRows.push(html);
+  });
+  const unit = m.unit || '개';
+  card.innerHTML =
+    '<div class="editor-head">'
+    + '<div class="name-row">'
+    +   '<input id="menu-name" class="input name-input" data-act="name" type="text" maxlength="30" value="' + escAttr(m.name || '') + '" placeholder="메뉴 이름" aria-label="메뉴 이름">'
+    +   '<button type="button" class="icon-btn danger" data-act="del-menu" title="메뉴 삭제" aria-label="메뉴 삭제">' + ico('trash') + '</button>'
+    + '</div>'
+    + '<div class="chips" id="menu-cat-chips">'
+    +   menuCatChipsHTML(m.cat)
+    + '</div>'
+    + '</div>'
+    + '<div class="field-grid">'
+    + '<div class="field">'
+    +   '<label for="batch-qty">1회 생산 수량</label>'
+    +   '<div class="stepper">'
+    +     '<button type="button" class="step-btn" data-act="step" data-step="-1" aria-label="하나 줄이기">' + ico('minus', 'ico-sm') + '</button>'
+    +     '<input id="batch-qty" data-act="batch" type="number" min="0" step="1" inputmode="numeric" value="' + num(m.batchQty) + '" aria-label="1회 생산 수량">'
+    +     '<button type="button" class="unit-toggle" data-act="unit-cycle" title="단위 바꾸기(개/잔)">' + esc(unit) + '</button>'
+    +     '<button type="button" class="step-btn" data-act="step" data-step="1" aria-label="하나 늘리기">' + ico('plus', 'ico-sm') + '</button>'
+    +   '</div>'
+    +   '<div class="chips quick-chips">' + (unit === '잔' ? [1,2,4,6,10] : [1,6,12,24]).map(n => '<button type="button" class="chip tiny' + (num(m.batchQty) === n ? ' on' : '') + '" data-act="batch-quick" data-n="' + n + '">' + n + '</button>').join('') + '</div>'
+    +   '<p class="hint batch-hint">수량을 바꾸면 아래 원재료·포장재 수량도 같은 비율로 함께 바뀝니다.</p>'
+    + '</div>'
+    + '<div class="field">'
+    +   '<label for="menu-price">1개 판매가</label>'
+    +   '<div class="unit-input big"><input id="menu-price" data-act="price" type="number" min="0" step="100" inputmode="numeric" value="' + num(m.price) + '" aria-label="1개 판매가"><em>원</em></div>'
+    + '</div>'
+    + '</div>'
+    + '<div class="section">'
+    +   '<div class="section-head"><h3>' + ico('wheat', 'ico-sm ico-head') + ' 원재료</h3><span class="section-sum" id="ing-sum"></span></div>'
+    +   '<div class="rows" id="ing-rows">' + (ingRows.join('') || '<p class="empty-line">아래 재료 칩을 눌러 추가하세요.</p>') + '</div>'
+    + '</div>'
+    + '<div class="section">'
+    +   '<div class="section-head"><h3>' + ico('package', 'ico-sm ico-head') + ' 포장재</h3><span class="section-sum" id="pkg-sum"></span></div>'
+    +   '<div class="rows" id="pkg-rows">' + (pkgRows.join('') || '<p class="empty-line">컵·박스·스티커 등을 추가하세요.</p>') + '</div>'
+    + '</div>'
+    + '<div class="add-box">'
+    +   '<div class="add-head"><span class="search-ico" aria-hidden="true">' + ico('search', 'ico-sm') + '</span><input id="mat-search" data-act="search" class="input" type="search" placeholder="재료·포장재 이름으로 찾기" value="' + escAttr(matSearch) + '" aria-label="재료 검색"></div>'
+    +   '<div class="chips mat-chips" id="mat-chips"></div>'
+    +   '<p class="hint">칩을 누르면 추가됩니다. 액체(ml) 재료는 <b>g</b>으로 넣어도 비중으로 ml를 계산해 정확히 반영합니다.</p>'
+    + '</div>';
+  renderMatChips();
+  updateSectionSums();
+}
+
+function renderMatChips(){
+  const m = currentMenu();
+  const box = $('#mat-chips');
+  if(!box || !m) return;
+  const used = {};
+  (m.items || []).forEach(it => { used[it.matId] = true; });
+  const q = matSearch.trim().toLowerCase();
+  const list = state.materials.filter(mt => {
+    if(q && mt.name.toLowerCase().indexOf(q) < 0) return false;
+    return true;
+  }).sort((a, b) => (a.cat === b.cat ? 0 : a.cat === 'ing' ? -1 : 1));
+  if(!list.length){
+    box.innerHTML = '<span class="empty-line">찾는 재료가 없습니다. ‘재료 단가표’ 탭에서 먼저 등록하세요.</span>';
+    return;
+  }
+  box.innerHTML = list.map(mt => {
+    const u = matUnitInfo(mt);
+    const on = !!used[mt.id];
+    return '<button type="button" class="chip mat-chip' + (on ? ' added' : '') + '" data-act="add-mat" data-id="' + escAttr(mt.id) + '">'
+      + '<span>' + (on ? ico('check', 'ico-sm') : ico('plus', 'ico-sm')) + ' ' + esc(mt.name) + '</span>'
+      + '<span class="mc-unit">' + fmt2(u.cost) + '원/' + unitLabel(u.base) + '</span></button>';
+  }).join('');
+}
+
+function updateSectionSums(){
+  const m = currentMenu();
+  if(!m) return;
+  const c = calcMenu(m);
+  const a = $('#ing-sum'), b = $('#pkg-sum');
+  if(a) a.textContent = '배치 ' + fmtW(c.ingCost);
+  if(b) b.textContent = '배치 ' + fmtW(c.pkgCost);
+}
+
+/* =========================================================
+   6. 화면 — 결과 카드 / 배달 비교
+   ========================================================= */
+function healthNote(rate){
+  if(rate == null || rate <= 0) return {cls:'mid', txt:'판매가를 입력하면 원가율을 짚어 드립니다.'};
+  if(rate < 30) return {cls:'ok', txt:'원가율 ' + pct(rate) + ' — 마진 여유가 큽니다. 재료를 조금 올려도 괜찮아요.'};
+  if(rate < 40) return {cls:'mid', txt:'원가율 ' + pct(rate) + ' — 무난한 편입니다.'};
+  if(rate < 50) return {cls:'warn', txt:'원가율 ' + pct(rate) + ' — 조금 높습니다. 판매가나 재료 단가를 점검해 보세요.'};
+  return {cls:'bad', txt:'원가율 ' + pct(rate) + ' — 마진이 거의 남지 않습니다. 가격이나 레시피를 조정하세요.'};
+}
+
+function updateResults(){
+  const m = currentMenu();
+  if(!m){
+    $('#res-menu-name').textContent = '메뉴 없음';
+    ['#res-unit-cost','#res-cost-rate','#res-unit-margin','#res-batch-qty','#res-batch-cost','#res-batch-margin','#rec-price'].forEach(s => { $(s).textContent = '—'; });
+    $('#rec-hint').textContent = '메뉴를 먼저 만들어 주세요.';
+    updateDelivery();
+    return;
+  }
+  const c = calcMenu(m);
+  $('#res-menu-name').textContent = m.name || '이름 없음';
+  $('#res-unit-cost').textContent = fmtW(c.unitCost);
+  const rateEl = $('#res-cost-rate');
+  rateEl.textContent = c.price > 0 ? pct(c.costRate) : '—';
+  rateEl.dataset.level = c.price <= 0 ? 'mid' : (c.costRate < 30 ? 'ok' : c.costRate < 40 ? 'mid' : c.costRate < 50 ? 'warn' : 'bad');
+  $('#res-unit-margin').textContent = fmtW(c.unitMargin);
+  $('#res-unit-margin').dataset.level = c.unitMargin < 0 ? 'bad' : '';
+  $('#res-batch-qty').textContent = fmt(c.batchQty) + (m.unit || '개');
+  $('#res-batch-cost').textContent = fmtW(c.batchCost);
+  $('#res-batch-margin').textContent = fmtW(c.batchMargin);
+
+  const target = num(state.settings.marginTarget);
+  $$('#margin-chips .chip[data-m]').forEach(b => b.classList.toggle('on', num(b.dataset.m) === target));
+  const presetHit = [60, 65, 70, 75].some(v => v === target);
+  const editBtn = $('#margin-edit-btn');
+  if(editBtn) editBtn.classList.toggle('on', !presetHit);
+  const customInp = $('#margin-custom-input');
+  if(customInp && customInp !== document.activeElement) customInp.value = target;
+  const rec = recommendPrice(c.unitCost, target);
+  $('#rec-price').textContent = c.unitCost > 0 ? fmtW(rec) : '—';
+  if(c.unitCost > 0){
+    const exact = c.unitCost / (1 - clamp(target, 0, 95) / 100);
+    $('#rec-hint').textContent = '원가 ' + fmtW(c.unitCost) + ' · 목표 ' + target + '% → 최소 ' + fmtW(Math.ceil(exact - 1e-6)) + ' (100원 올림)';
+  }else{
+    $('#rec-hint').textContent = '재료를 넣으면 목표 마진에 맞는 판매가를 계산합니다.';
+  }
+  const h = healthNote(c.price > 0 ? c.costRate : null);
+  const hn = $('#health-note');
+  hn.className = 'health ' + h.cls;
+  hn.textContent = h.txt;
+  updateDelivery();
+}
+
+/* 목표 마진율 직접입력 칸 열기/닫기 */
+function toggleMarginCustom(open){
+  const box = $('#margin-custom');
+  if(!box) return;
+  const willOpen = typeof open === 'boolean' ? open : box.hasAttribute('hidden');
+  box.toggleAttribute('hidden', !willOpen);
+  const btn = $('#margin-edit-btn');
+  if(btn) btn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+  if(willOpen){
+    const ci = $('#margin-custom-input');
+    if(ci){ ci.value = num(state.settings.marginTarget); ci.focus(); ci.select(); }
+  }
+}
+
+function syncVatChips(){
+  $$('[data-vat]').forEach(b => b.classList.toggle('on', b.dataset.vat === state.settings.vatMode));
+}
+
+function syncDeliveryInputs(){
+  $('#dv-broker').value = num(state.settings.broker);
+  $('#dv-pay').value = num(state.settings.pay);
+  $('#dv-fee').value = num(state.settings.fee);
+  syncDeliveryPrice();
+  $$('#fee-presets .chip').forEach(b => b.classList.remove('on'));
+  syncVatChips();
+}
+/* 현재 1회 생산 수량 표기 — 예: 10잔 / 12개 */
+function batchUnitLabel(m){
+  const q = Math.max(0, num(m && m.batchQty));
+  return fmt(q) + ((m && m.unit) || '개');
+}
+/* 배달앱 판매가 입력값 = 1개 기준값 × 1회 생산 수량 */
+function syncDeliveryPrice(){
+  const m = currentMenu();
+  const n = m ? Math.max(0, num(m.batchQty)) : 0;
+  const per = m ? Math.max(0, m.dvPrice == null ? num(m.price) : num(m.dvPrice)) : 0;
+  $('#dv-price').value = Math.round(per * (n > 0 ? n : 1));
+  const lab = m ? batchUnitLabel(m) : '';
+  const lbl = $('#dv-price-label');
+  if(lbl) lbl.textContent = m && n > 1 ? '배달앱 판매가 · ' + lab + ' 기준' : '배달앱 판매가';
+}
+
+function updateDelivery(){
+  const m = currentMenu();
+  const s = state.settings;
+  const c = m ? calcMenu(m) : {unitCost:0, price:0, batchCost:0, batchQty:0};
+  const n = m ? Math.max(0, num(m.batchQty)) : 0;
+  const lab = m ? batchUnitLabel(m) : (n + '개');
+  const perUnit = (m && (m.unit === '잔' ? '1잔' : '1개')) || '1개';
+  const storeTotal = c.price * n;   // N개를 한 번에 팔 때 매장 판매가
+  const appTotal = num($('#dv-price').value);   // N개 기준 배달앱 판매가
+  const store = vatSplit(storeTotal, s.vatMode);
+  const app = vatSplit(appTotal, s.vatMode);
+  const rate = (num(s.broker) + num(s.pay)) / 100;
+  const commission = appTotal * rate;
+  const fee = num(s.fee);                       // 1건(이번 생산·배달 1회) 기준
+  const storeNet = storeTotal > 0 ? store.supply - c.batchCost : 0;
+  const appNet = appTotal > 0 ? app.supply - commission - fee - c.batchCost : 0;
+
+  const sub = $('#dv-sub');
+  if(sub) sub.textContent = (n > 0 ? lab + ' 기준 순이익을 비교합니다' : '순이익을 비교합니다')
+    + ' — 부가세·중개수수료·결제수수료·점주부담 배달비를 빼고 계산합니다.';
+  const sl = $('#dv-store-net-label'), al = $('#dv-app-net-label');
+  if(sl) sl.textContent = (n > 0 ? lab : '1개') + ' 순이익';
+  if(al) al.textContent = (n > 0 ? lab : '1개') + ' 순이익';
+
+  $('#dv-store-price').textContent = (n > 0 ? lab + ' 판매가 ' : '판매가 ') + fmtW(storeTotal);
+  $('#dv-app-price').textContent = (n > 0 ? lab + ' 판매가 ' : '판매가 ') + fmtW(appTotal);
+  $('#dv-store-supply').textContent = fmtW(store.supply);
+  $('#dv-store-cost').textContent = '−' + fmtW(c.batchCost);
+  $('#dv-store-net').textContent = (storeNet < 0 ? '−' : '') + fmtW(Math.abs(storeNet));
+  $('#dv-store-net').className = storeNet < 0 ? 'neg' : 'pos';
+  const sp = $('#dv-store-per');
+  if(sp) sp.innerHTML = n > 0 && storeTotal > 0 ? perUnit + '당 <b>' + fmtW(storeNet / n) + '</b>' : '';
+
+  $('#dv-app-supply').textContent = fmtW(app.supply);
+  $('#dv-app-commission').textContent = '−' + fmtW(commission);
+  $('#dv-app-fee').textContent = '−' + fmtW(fee);
+  $('#dv-app-cost').textContent = '−' + fmtW(c.batchCost);
+  $('#dv-app-net').textContent = (appNet < 0 ? '−' : '') + fmtW(Math.abs(appNet));
+  $('#dv-app-net').className = appNet < 0 ? 'neg' : 'pos';
+  const ap = $('#dv-app-per');
+  if(ap) ap.innerHTML = n > 0 && appTotal > 0 ? perUnit + '당 <b>' + fmtW(appNet / n) + '</b>' : '';
+
+  const diff = appNet - storeNet;
+  const diffEl = $('#dv-diff');
+  diffEl.classList.toggle('neg', diff < 0);
+  if(storeTotal <= 0 || appTotal <= 0){
+    diffEl.innerHTML = '판매가를 입력하면 매장과 배달앱의 순이익 차이를 보여 줍니다.';
+  }else if(Math.abs(diff) < 1){
+    diffEl.innerHTML = '매장과 배달앱의 ' + (n > 0 ? lab : '1개') + ' 순이익이 <b>같습니다</b>.';
+  }else if(diff > 0){
+    diffEl.innerHTML = '배달앱이 ' + (n > 0 ? lab : '1개') + ' 기준 <b>' + fmtW(diff) + '</b> 더 남습니다.';
+  }else{
+    diffEl.innerHTML = '배달앱이 ' + (n > 0 ? lab : '1개') + ' 기준 <b>' + fmtW(-diff) + '</b> 덜 남습니다.';
+  }
+
+  const denom = (s.vatMode === 'incl' ? 1 / 1.1 : 1) - rate;
+  if(storeTotal > 0 && denom > 0){
+    const need = (store.supply + fee) / denom;
+    $('#dv-needed').textContent = '매장과 같은 순이익을 내려면 배달 판매가를 ' + fmtW(Math.ceil((need - 1e-6) / 100) * 100)
+      + ' 이상으로 잡으세요' + (n > 1 ? ' (' + lab + ' 기준)' : '') + '.';
+  }else{
+    $('#dv-needed').textContent = '';
+  }
+}
+
+/* =========================================================
+   7. 화면 — 재료 단가표
+   ========================================================= */
+function renderMatFilter(){
+  $$('#mat-filter .chip').forEach(b => b.classList.toggle('on', b.dataset.matfilter === matFilter));
+}
+function renderMaterials(){
+  const box = $('#mat-list');
+  const list = state.materials.filter(m => matFilter === 'all' || m.cat === matFilter);
+  $('#mat-count').textContent = state.materials.length + '개';
+  if(!list.length){
+    box.innerHTML = '<p class="mat-empty">등록된 ' + (matFilter === 'ing' ? '식재료' : matFilter === 'pkg' ? '포장재' : '재료') + '가 없습니다. 위에서 추가해 주세요.</p>';
+    return;
+  }
+  box.innerHTML = list.map(m => {
+    const u = matUnitInfo(m);
+    const liquid = (u.base === 'ml');
+    return '<div class="mat-row" data-id="' + escAttr(m.id) + '">'
+      + '<div class="cell-name">'
+      +   '<input type="text" data-mat-field="name" data-id="' + escAttr(m.id) + '" value="' + escAttr(m.name) + '" maxlength="30" aria-label="재료 이름">'
+      +   '<button type="button" class="icon-btn danger" data-act="del-mat" data-id="' + escAttr(m.id) + '" title="삭제" aria-label="' + escAttr(m.name) + ' 삭제">' + ico('x') + '</button>'
+      + '</div>'
+      + '<div class="mat-cell"><span class="lbl">분류</span>'
+      +   '<button type="button" class="mat-cat-toggle' + (m.cat === 'pkg' ? ' pkg' : '') + '" data-act="toggle-cat" data-id="' + escAttr(m.id) + '" title="클릭해서 식재료 ↔ 포장재">' + (m.cat === 'pkg' ? ico('package', 'ico-sm') + ' 포장재' : ico('wheat', 'ico-sm') + ' 식재료') + '</button></div>'
+      + '<div class="mat-cell"><span class="lbl">구매단위</span>'
+      +   '<select data-mat-field="punit" data-id="' + escAttr(m.id) + '" aria-label="구매 단위">'
+      +     UNITS.map(x => '<option value="' + x.id + '"' + (m.pUnit === x.id ? ' selected' : '') + '>' + x.label + '</option>').join('')
+      +   '</select></div>'
+      + '<div class="mat-cell"><span class="lbl">구매수량</span>'
+      +   '<input type="number" min="0" step="any" inputmode="decimal" data-mat-field="pqty" data-id="' + escAttr(m.id) + '" value="' + num(m.pQty) + '" aria-label="구매 수량"></div>'
+      + '<div class="mat-cell"><span class="lbl">구매가격(원)</span>'
+      +   '<input type="number" min="0" step="any" inputmode="numeric" data-mat-field="pprice" data-id="' + escAttr(m.id) + '" value="' + num(m.pPrice) + '" aria-label="구매 가격"></div>'
+      + '<div class="mat-cell"><span class="lbl">비중(g/ml)</span>'
+      +   (liquid
+            ? '<div class="density-input" style="width:100%"><input type="number" min="0.1" step="0.01" inputmode="decimal" data-mat-field="density" data-id="' + escAttr(m.id) + '" value="' + fmt2(densityOf(m)) + '" aria-label="비중"><em>g/ml</em></div>'
+            : '<span class="mat-na">—</span>')
+      + '</div>'
+      + '<div class="mat-cell cell-unitprice"><span class="lbl">단위당 단가</span>'
+      +   '<span class="unit-price">' + fmt2(u.cost) + '원/' + unitLabel(u.base)
+      +   '<small>' + fmt(num(m.pQty)) + unitLabel(m.pUnit === 'ea' ? 'ea' : m.pUnit) + ' ' + fmtW(m.pPrice) + '</small></span></div>'
+      + '</div>';
+  }).join('');
+}
+function matPreviewFromDraft(){
+  const me = $('#mat-preview');
+  if(!me) return;
+  const u = UNIT_MAP[matDraft.unit] || UNIT_MAP.ea;
+  const baseQty = num($('#mat-pqty').value) * u.mult;
+  const price = num($('#mat-pprice').value);
+  me.textContent = baseQty > 0 && price > 0 ? fmt2(price / baseQty) + '원/' + unitLabel(u.base) : '—';
+}
+function syncMatFormChips(){
+  $$('#mat-cat-chips .chip').forEach(b => b.classList.toggle('on', b.dataset.mcat === matDraft.cat));
+  $$('#mat-unit-chips .chip').forEach(b => b.classList.toggle('on', b.dataset.munit === matDraft.unit));
+  const u = UNIT_MAP[matDraft.unit] || UNIT_MAP.ea;
+  $('#mat-density-wrap').hidden = !(u.base === 'ml');
+  $$('#density-presets .chip').forEach(b => b.classList.toggle('on', Math.abs(num(b.dataset.density) - matDraft.density) < 0.001));
+}
+function addMaterialFromForm(e){
+  if(e) e.preventDefault();
+  const name = $('#mat-name').value.trim();
+  const pQty = num($('#mat-pqty').value);
+  const pPrice = num($('#mat-pprice').value);
+  if(!name){ toast('재료 이름을 적어 주세요.'); $('#mat-name').focus(); return; }
+  if(pQty <= 0){ toast('구매 수량을 1 이상으로 적어 주세요.'); $('#mat-pqty').focus(); return; }
+  if(pPrice <= 0){ toast('구매 가격을 적어 주세요.'); $('#mat-pprice').focus(); return; }
+  const u = UNIT_MAP[matDraft.unit] || UNIT_MAP.ea;
+  const mat = {
+    id: uid('m_'),
+    name: name,
+    cat: matDraft.cat,
+    pUnit: matDraft.unit,
+    pQty: pQty,
+    pPrice: pPrice,
+    density: (u.base === 'ml') ? (num($('#mat-density').value) || 1) : null
+  };
+  state.materials.push(mat);
+  save();
+  $('#mat-name').value = '';
+  $('#mat-pqty').value = 1;
+  $('#mat-pprice').value = '';
+  matPreviewFromDraft();
+  renderMaterials();
+  renderEditor();
+  updateResults();
+  renderPrint();
+  toast('‘' + name + '’을(를) 단가표에 추가했습니다.');
+}
+
+/* =========================================================
+   8. 화면 — 손익분기
+   ========================================================= */
+function syncBepInputs(){
+  const b = state.settings.bep;
+  $('#fx-rent').value = num(b.rent);
+  $('#fx-maint').value = num(b.maint);
+  $('#fx-labor').value = num(b.labor);
+  $('#fx-etc').value = num(b.etc);
+  $('#bep-days').value = num(b.days) || 30;
+  $('#bep-avg-price').value = num(b.avgPrice);
+  $('#bep-avg-rate').value = num(b.avgCostRate);
+}
+function renderBepChips(){
+  const b = state.settings.bep;
+  $$('#bep-mode-chips .chip').forEach(x => x.classList.toggle('on', x.dataset.mode === b.mode));
+  $('#bep-direct').hidden = b.mode !== 'direct';
+  const box = $('#bep-menu-chips');
+  box.innerHTML = state.menus.map(m => {
+    const c = calcMenu(m);
+    return '<button type="button" class="chip' + (b.mode === 'menu' && b.menuId === m.id ? ' on' : '') + '" data-act="bep-menu" data-id="' + escAttr(m.id) + '">'
+      + esc(m.name || '이름 없음') + ' <span class="count">' + fmtW(c.unitCost) + '</span></button>';
+  }).join('') || '<span class="empty-line">메뉴가 없습니다.</span>';
+  box.style.display = b.mode === 'menu' ? '' : 'none';
+  $$('[data-vat]').forEach(x => x.classList.toggle('on', x.dataset.vat === state.settings.vatMode));
+}
+function updateBep(){
+  const b = state.settings.bep;
+  const fixed = num(b.rent) + num(b.maint) + num(b.labor) + num(b.etc);
+  $('#fx-total').textContent = fmtW(fixed);
+  const days = Math.max(1, num(b.days) || 30);
+  let price = 0, unitCost = 0, label = '';
+  if(b.mode === 'menu'){
+    const m = state.menus.find(x => x.id === b.menuId) || state.menus[0];
+    if(m){
+      const c = calcMenu(m);
+      price = c.price; unitCost = c.unitCost;
+      label = m.name || '이름 없음';
+    }
+  }else{
+    price = num(b.avgPrice);
+    unitCost = price * num(b.avgCostRate) / 100;
+    label = '평균 객단가 ' + fmtW(price) + ' · 원가율 ' + pct(b.avgCostRate);
+  }
+  const supply = vatSplit(price, state.settings.vatMode).supply;
+  const contrib = supply - unitCost;
+  if(contrib <= 0 || fixed <= 0){
+    $('#bep-contrib').textContent = contrib > 0 ? fmtW(contrib) : '—';
+    $('#bep-monthly').textContent = '—';
+    $('#bep-daily').textContent = '—';
+    $('#bep-revenue').textContent = '—';
+    $('#bep-note').textContent = fixed <= 0 ? '월 고정비를 입력하면 손익분기 판매량을 계산합니다.' : '1개 공헌이익이 0 이하입니다. 판매가가 원가보다 낮거나 같습니다.';
+    return;
+  }
+  const monthly = Math.ceil(fixed / contrib - 1e-9);
+  const daily = Math.ceil(monthly / days - 1e-9);
+  $('#bep-contrib').textContent = fmtW(contrib);
+  $('#bep-monthly').textContent = fmt(monthly) + '개';
+  $('#bep-daily').textContent = fmt(daily) + '개';
+  $('#bep-daily-sub').textContent = '월 ' + days + '일 영업 기준';
+  $('#bep-revenue').textContent = fmtW(monthly * price);
+  $('#bep-note').innerHTML = '<b>' + esc(label) + '</b> 기준 · 판매가 ' + fmtW(price) + '의 공급가액 ' + fmtW(supply) + ' − 원가 ' + fmtW(unitCost)
+    + ' = 1개당 ' + fmtW(contrib) + '이 남습니다. 월 고정비 ' + fmtW(fixed) + '을 메우려면 한 달에 <b>' + fmt(monthly) + '개</b>(하루 ' + fmt(daily) + '개)를 팔아야 합니다.';
+}
+
+/* =========================================================
+   9. 화면 — 인쇄 / 기록 파일
+   ========================================================= */
+function renderPrint(){
+  const now = new Date();
+  const dateStr = now.getFullYear() + '년 ' + (now.getMonth() + 1) + '월 ' + now.getDate() + '일';
+  const vatTxt = state.settings.vatMode === 'incl' ? '부가세 포함 10%' : '간이·면세';
+  const rows = state.menus.map(m => {
+    const c = calcMenu(m);
+    return '<tr>'
+      + '<td class="nm">' + esc(m.name || '이름 없음') + '</td>'
+      + '<td>' + esc(CAT_LABEL[m.cat] || '') + '</td>'
+      + '<td class="r">' + fmt(c.batchQty) + (m.unit || '개') + '</td>'
+      + '<td class="r">' + fmtW(c.unitCost) + '</td>'
+      + '<td class="r">' + fmtW(c.price) + '</td>'
+      + '<td class="r">' + (c.price > 0 ? pct(c.costRate) : '—') + '</td>'
+      + '<td class="r">' + fmtW(c.unitMargin) + '</td>'
+      + '<td class="r">' + fmtW(c.batchMargin) + '</td>'
+      + '</tr>';
+  }).join('');
+  const details = state.menus.map(m => {
+    const c = calcMenu(m);
+    const items = c.rows.map(r => '<tr>'
+      + '<td>' + (r.mat.cat === 'pkg' ? '포장' : '재료') + '</td>'
+      + '<td>' + esc(r.mat.name) + '</td>'
+      + '<td class="r">' + fmt2(r.qty) + unitLabel(r.unit) + (r.converted ? ' (≈' + fmt2(r.baseQty) + unitLabel(r.base) + ')' : '') + '</td>'
+      + '<td class="r">' + (r.loss ? fmt2(r.loss) + '%' : '—') + '</td>'
+      + '<td class="r">' + fmtW(r.cost) + '</td></tr>').join('');
+    return '<section class="p-menu">'
+      + '<h3>' + esc(m.name || '이름 없음') + ' <span>' + esc(CAT_LABEL[m.cat] || '') + ' · 1회 ' + fmt(c.batchQty) + (m.unit || '개')
+      + ' · 1개 원가 ' + fmtW(c.unitCost) + ' · 판매가 ' + fmtW(c.price) + ' · 원가율 ' + (c.price > 0 ? pct(c.costRate) : '—') + '</span></h3>'
+      + '<table class="p-table p-detail"><thead><tr><th>구분</th><th>재료·포장재</th><th class="r">사용량</th><th class="r">로스율</th><th class="r">금액</th></tr></thead><tbody>'
+      + (items || '<tr><td colspan="5">등록된 재료가 없습니다.</td></tr>')
+      + '</tbody><tfoot><tr><th colspan="4">1회 총 원가</th><th class="r">' + fmtW(c.batchCost) + '</th></tr></tfoot></table>'
+      + '</section>';
+  }).join('');
+  $('#print-sheet').innerHTML =
+    '<header class="p-head"><div><h1>레시피 원가표</h1><p>카페 · 제과 · 공방</p></div>'
+    + '<div class="p-meta">' + dateStr + '<br>총 ' + state.menus.length + '개 메뉴 · ' + vatTxt + '</div></header>'
+    + '<table class="p-table p-summary"><thead><tr><th>메뉴</th><th>분류</th><th class="r">1회 수량</th><th class="r">1개 원가</th><th class="r">판매가</th><th class="r">원가율</th><th class="r">1개 마진</th><th class="r">1회 마진</th></tr></thead><tbody>'
+    + (rows || '<tr><td colspan="8">메뉴가 없습니다.</td></tr>')
+    + '</tbody></table>'
+    + '<h2 class="p-sub">메뉴별 상세</h2>' + details
+    + '<footer class="p-foot">원가율 = 1개 원가 ÷ 판매가 · 로스율은 사용량에 가산 · 액체는 비중(g/ml)으로 g↔ml 환산 · ' + dateStr + ' 기준</footer>';
+}
+
+function download(blob, filename){
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(() => { URL.revokeObjectURL(url); a.remove(); }, 1000);
+}
+function ymd(){
+  const d = new Date();
+  const p = n => String(n).padStart(2, '0');
+  return d.getFullYear() + p(d.getMonth() + 1) + p(d.getDate());
+}
+function exportCSV(){
+  const head = ['메뉴','분류','1회 생산 수량','1개 원가(원)','판매가(원)','원가율(%)','1개 마진(원)','1회 총마진(원)'];
+  const lines = [head].concat(state.menus.map(m => {
+    const c = calcMenu(m);
+    return [m.name, (CAT_LABEL[m.cat] || ''), c.batchQty + (m.unit || '개'),
+      Math.round(c.unitCost), Math.round(c.price), c.price > 0 ? pct(c.costRate) : '',
+      Math.round(c.unitMargin), Math.round(c.batchMargin)];
+  }));
+  const csv = '\ufeff' + lines.map(r => r.map(v => '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"').join(',')).join('\r\n');
+  download(new Blob([csv], {type:'text/csv;charset=utf-8'}), '레시피_원가표_' + ymd() + '.csv');
+  toast('CSV 파일을 내려받았습니다.');
+}
+function exportJSON(){
+  const data = clone(state);
+  data.exportedAt = new Date().toISOString();
+  download(new Blob([JSON.stringify(data, null, 2)], {type:'application/json'}), '레시피_기록_' + ymd() + '.json');
+  toast('전체 기록 파일을 저장했습니다.');
+}
+function restoreJSON(file){
+  const reader = new FileReader();
+  reader.onload = () => {
+    try{
+      const parsed = normalize(JSON.parse(String(reader.result)));
+      if(!parsed) throw new Error('형식 오류');
+      state = parsed;
+      save();
+      renderAll();
+      toast('저장한 파일을 불러왔습니다.');
+    }catch(err){
+      toast('저장한 파일을 불러오지 못했습니다. 이 앱에서 저장한 파일인지 확인해 주세요.');
+    }
+  };
+  reader.readAsText(file);
+}
+
+/* =========================================================
+   10. 동작 — 메뉴 편집
+   ========================================================= */
+function addMenu(){
+  const cat = state.activeCat === 'all' ? state.categories[0].id : state.activeCat;
+  const m = {id:uid('menu_'), name:'새 메뉴', cat:cat, unit: cat === 'drink' ? '잔' : '개', batchQty:1, price:0, dvPrice:null, items:[]};
+  state.menus.push(m);
+  state.activeMenuId = m.id;
+  save();
+  renderCatTabs(); renderMenuChips(); renderEditor(); updateResults(); renderPrint();
+  const inp = $('#menu-name');
+  if(inp){ inp.focus(); inp.select(); }
+}
+function deleteMenu(){
+  const m = currentMenu();
+  if(!m) return;
+  if(state.menus.length <= 1){ toast('메뉴는 최소 1개가 있어야 합니다.'); return; }
+  const id = m.id, name = m.name || '이름 없음';
+  askConfirm({
+    title: '메뉴 삭제',
+    message: '‘' + name + '’ 메뉴를 삭제할까요?\n이 메뉴의 재료 구성도 함께 사라집니다.',
+    okText: '삭제', danger: true
+  }, function(){
+    if(!state.menus.some(x => x.id === id)) return;   /* 모달을 띄운 사이 이미 지워졌으면 그대로 */
+    state.menus = state.menus.filter(x => x.id !== id);
+    state.activeMenuId = state.menus[0].id;
+    if(state.settings.bep.menuId === id) state.settings.bep.menuId = state.menus[0].id;
+    save();
+    renderCatTabs(); renderMenuChips(); renderEditor(); updateResults(); renderBepChips(); updateBep(); renderPrint(); syncSampleBar();
+    toast('메뉴를 삭제했습니다.');
+  });
+}
+function addItemToMenu(matId){
+  const m = currentMenu();
+  const mat = getMat(matId);
+  if(!m || !mat) return;
+  if((m.items || []).some(it => it.matId === matId)){ toast('이미 들어 있는 재료입니다. 수량만 고쳐 주세요.'); return; }
+  const u = matUnitInfo(mat);
+  const qty = u.base === 'ea' ? 1 : 100;
+  m.items.push({matId:matId, qty:qty, loss:0, unit:u.base});
+  save();
+  renderEditor(); updateResults(); renderPrint();
+  toast('‘' + mat.name + '’을(를) 넣었습니다. 수량을 맞춰 주세요.');
+}
+function cycleItemUnit(i){
+  const m = currentMenu();
+  if(!m || !m.items[i]) return;
+  const it = m.items[i];
+  const mat = getMat(it.matId);
+  if(!mat) return;
+  const u = matUnitInfo(mat);
+  if(u.base !== 'ml') return;
+  const cur = (it.unit === 'g' || it.unit === 'ml') ? it.unit : 'ml';
+  it.unit = cur === 'g' ? 'ml' : 'g';
+  save();
+  renderEditor(); updateResults(); renderPrint();
+}
+/* 1회 생산 수량 변경 — 원재료·포장재 수량을 같은 비율로 함께 조정 (1개 원가 유지) */
+const lastBatchQty = {};   // 메뉴별 마지막 유효(>0) 생산 수량 — 빈 칸·0 타이핑 중에도 기준 유지
+function round2(v){ return Math.round(num(v) * 100) / 100; }
+function batchBaseQty(m){
+  const cur = num(m.batchQty);
+  if(cur > 0) return cur;
+  const last = num(lastBatchQty[m.id]);
+  return last > 0 ? last : 0;
+}
+function scaleItemsToBatch(m, oldQty, newQty){
+  const from = num(oldQty), to = num(newQty);
+  if(!(from > 0) || !(to > 0)) return 0;   // 빈 값·0 중간 입력에서는 수량을 건드리지 않음
+  const ratio = to / from;
+  if(!isFinite(ratio) || ratio <= 0) return 0;
+  if(Math.abs(ratio - 1) < 1e-9) return 1;
+  (m.items || []).forEach(it => { it.qty = round2(num(it.qty) * ratio); });
+  return ratio;
+}
+function changeBatchQty(newRaw){
+  const m = currentMenu();
+  if(!m) return 1;
+  const newQty = Math.max(0, num(newRaw));
+  const ratio = scaleItemsToBatch(m, batchBaseQty(m), newQty) || 1;
+  m.batchQty = newQty;
+  if(newQty > 0) lastBatchQty[m.id] = newQty;
+  return ratio;
+}
+/* 에디터를 다시 그리지 않고 수량 칸·줄 단가만 갱신(입력 포커스 유지) */
+function refreshItemRows(){
+  const m = currentMenu();
+  if(!m) return;
+  (m.items || []).forEach((it, i) => {
+    const row = document.querySelector('.mrow[data-i="' + i + '"]');
+    if(!row) return;
+    const qtyInp = row.querySelector('[data-act="qty"]');
+    if(qtyInp && qtyInp !== document.activeElement) qtyInp.value = num(it.qty);
+    const mat = getMat(it.matId);
+    if(!mat) return;
+    const r = calcItem(it, mat);
+    const costEl = row.querySelector('.mcost');
+    if(costEl) costEl.innerHTML = '<b>' + fmtW(r.cost) + '</b>' + (r.converted ? '<span class="conv">≈ ' + fmt2(r.baseQty) + unitLabel(r.base) + '</span>' : '');
+  });
+  updateSectionSums();
+}
+function stepBatch(delta){
+  const m = currentMenu();
+  if(!m) return;
+  const next = Math.max(0, Math.round(batchBaseQty(m) + delta));
+  changeBatchQty(next);
+  const inp = $('#batch-qty');
+  if(inp) inp.value = m.batchQty;
+  refreshItemRows(); syncDeliveryPrice(); save(); updateResults(); renderMenuChips(); renderPrint();
+}
+function setBatch(n){
+  const m = currentMenu(); if(!m) return;
+  changeBatchQty(n);
+  const inp = $('#batch-qty'); if(inp) inp.value = num(n);
+  $$('.quick-chips .chip').forEach(b => b.classList.toggle('on', num(b.dataset.n) === num(n)));
+  refreshItemRows(); syncDeliveryPrice(); save(); updateResults(); renderMenuChips(); renderPrint();
+}
+function cycleMenuUnit(){
+  const m = currentMenu(); if(!m) return;
+  m.unit = m.unit === '잔' ? '개' : '잔';
+  save();
+  const t = $('[data-act="unit-cycle"]'); if(t) t.textContent = m.unit;
+  updateResults(); renderPrint();
+}
+function applyRecommended(){
+  const m = currentMenu(); if(!m) return;
+  const c = calcMenu(m);
+  const rec = recommendPrice(c.unitCost, state.settings.marginTarget);
+  if(rec <= 0){ toast('재료를 먼저 넣어 주세요.'); return; }
+  const wasSame = (m.dvPrice == null || num(m.dvPrice) === num(m.price));
+  m.price = rec;
+  if(wasSame) m.dvPrice = rec;
+  const inp = $('#menu-price'); if(inp) inp.value = rec;
+  if(wasSame) syncDeliveryPrice();
+  save(); updateResults(); renderMenuChips(); renderPrint();
+  toast('판매가를 ' + fmtW(rec) + '으로 바꿨습니다.');
+}
+
+/* =========================================================
+   11. 이벤트
+   ========================================================= */
+document.addEventListener('click', function(e){
+  const tabBtn = e.target.closest('[data-tab]');
+  if(tabBtn){ switchTab(tabBtn.dataset.tab); return; }
+
+  const vatBtn = e.target.closest('[data-vat]');
+  if(vatBtn){
+    state.settings.vatMode = vatBtn.dataset.vat === 'none' ? 'none' : 'incl';
+    save(); syncVatChips(); updateDelivery(); updateBep(); renderPrint();
+    return;
+  }
+  const presetBtn = e.target.closest('[data-preset]');
+  if(presetBtn){
+    const p = presetBtn.dataset.preset;
+    if(p === 'store'){ state.settings.broker = 0; state.settings.pay = 0; state.settings.fee = 0; }
+    else if(p === 'app'){ state.settings.broker = 12.5; state.settings.pay = 3; state.settings.fee = 2500; }
+    else { state.settings.broker = 0; state.settings.pay = 0; state.settings.fee = 0; }
+    $$('#fee-presets .chip').forEach(b => b.classList.toggle('on', b === presetBtn));
+    $('#dv-broker').value = state.settings.broker;
+    $('#dv-pay').value = state.settings.pay;
+    $('#dv-fee').value = state.settings.fee;
+    save(); updateDelivery();
+    return;
+  }
+  const mcat = e.target.closest('[data-mcat]');
+  if(mcat){ matDraft.cat = mcat.dataset.mcat; syncMatFormChips(); return; }
+  const munit = e.target.closest('[data-munit]');
+  if(munit){ matDraft.unit = munit.dataset.munit; syncMatFormChips(); matPreviewFromDraft(); return; }
+  const dens = e.target.closest('[data-density]');
+  if(dens){
+    matDraft.density = num(dens.dataset.density);
+    $('#mat-density').value = matDraft.density;
+    syncMatFormChips();
+    return;
+  }
+  const mf = e.target.closest('[data-matfilter]');
+  if(mf){ matFilter = mf.dataset.matfilter; renderMatFilter(); renderMaterials(); return; }
+
+  const actEl = e.target.closest('[data-act]');
+  if(!actEl) return;
+  const act = actEl.dataset.act;
+  const m = currentMenu();
+
+  switch(act){
+    case 'cat':
+      state.activeCat = actEl.dataset.cat;
+      save(); renderCatTabs(); renderMenuChips();
+      break;
+    case 'pick-menu':
+      state.activeMenuId = actEl.dataset.id;
+      save(); renderMenuChips(); renderEditor(); updateResults(); syncDeliveryPrice(); updateDelivery();
+      break;
+    case 'new-menu':
+      addMenu();
+      break;
+    case 'del-menu':
+      deleteMenu();
+      break;
+    case 'menu-cat':
+      if(m){ m.cat = actEl.dataset.cat; save(); renderEditor(); renderCatTabs(); renderMenuChips(); renderPrint(); }
+      break;
+    case 'step':
+      stepBatch(Number(actEl.dataset.step) || 0);
+      break;
+    case 'batch-quick':
+      setBatch(num(actEl.dataset.n));
+      break;
+    case 'unit-cycle':
+      cycleMenuUnit();
+      break;
+    case 'del-item':
+      if(m){
+        m.items.splice(Number(actEl.dataset.i), 1);
+        save(); renderEditor(); updateResults(); renderPrint();
+      }
+      break;
+    case 'item-unit':
+      cycleItemUnit(Number(actEl.dataset.i));
+      break;
+    case 'add-mat':
+      addItemToMenu(actEl.dataset.id);
+      break;
+    case 'margin':
+      state.settings.marginTarget = num(actEl.dataset.m);
+      save(); updateResults(); renderPrint();
+      break;
+    case 'margin-edit':
+      toggleMarginCustom();
+      break;
+    case 'apply-rec':
+      applyRecommended();
+      break;
+    case 'dv-same':
+      if(m){ m.dvPrice = num(m.price); syncDeliveryPrice(); save(); updateDelivery(); }
+      break;
+    case 'bep-mode':
+      state.settings.bep.mode = actEl.dataset.mode;
+      save(); renderBepChips(); updateBep();
+      break;
+    case 'bep-menu':
+      state.settings.bep.menuId = actEl.dataset.id;
+      save(); renderBepChips(); updateBep();
+      break;
+    case 'bep-days':
+      state.settings.bep.days = num(actEl.dataset.n);
+      $('#bep-days').value = state.settings.bep.days;
+      save(); updateBep();
+      break;
+    case 'del-mat':
+      deleteMaterial(actEl.dataset.id);
+      break;
+    case 'toggle-cat': {
+      const mat = getMat(actEl.dataset.id);
+      if(mat){
+        mat.cat = mat.cat === 'pkg' ? 'ing' : 'pkg';
+        save(); renderMaterials(); renderEditor(); updateResults(); renderPrint();
+      }
+      break;
+    }
+    case 'cat-manage':
+      openCatManager();
+      break;
+    case 'cat-close':
+      closeCatManager();
+      break;
+    case 'cat-icon':
+      catIconOpen = catIconOpen === actEl.dataset.id ? null : actEl.dataset.id;
+      catPendingDelete = null;
+      renderCatManager();
+      break;
+    case 'cat-icon-pick': {
+      const c = state.categories.find(x => x.id === actEl.dataset.id);
+      if(c && CAT_ICON_MAP[actEl.dataset.icon]){
+        c.icon = actEl.dataset.icon;
+        catIconOpen = null;
+        syncCategoryViews();
+        renderCatManager();
+      }
+      break;
+    }
+    case 'cat-del':
+      catPendingDelete = actEl.dataset.id;
+      catIconOpen = null;
+      renderCatManager();
+      break;
+    case 'cat-del-cancel':
+      catPendingDelete = null;
+      renderCatManager();
+      break;
+    case 'cat-del-ok':
+      deleteCategory(actEl.dataset.id);
+      break;
+    case 'cat-new-icon':
+      catDraftIcon = CAT_ICON_MAP[actEl.dataset.icon] ? actEl.dataset.icon : 'tag';
+      renderCatManager();
+      break;
+    case 'cat-add':
+      addCategory();
+      break;
+    case 'clear-sample':
+      clearSampleMenus();
+      break;
+    case 'dismiss-sample':
+      dismissSampleBar();
+      break;
+    case 'print':
+      switchTab('print');
+      setTimeout(() => window.print(), 150);
+      break;
+    case 'csv':
+      exportCSV();
+      break;
+    case 'backup':
+      exportJSON();
+      break;
+    case 'restore-btn':
+      $('#restore-file').click();
+      break;
+    case 'reset':
+      askConfirm({
+        title: '샘플로 초기화',
+        message: '샘플 데이터로 초기화할까요?\n지금 저장된 메뉴·재료가 모두 사라집니다.',
+        okText: '초기화', danger: true
+      }, function(){
+        state = defaultState();
+        save();
+        renderAll();
+        toast('샘플 데이터로 되돌렸습니다.');
+      });
+      break;
+  }
+});
+
+/* 입력(즉시 반영) */
+document.addEventListener('input', function(e){
+  const t = e.target;
+  if(t.dataset.act === 'cat-name'){
+    setCategoryName(t.dataset.id, t.value, false);   /* 치는 동안 탭·칩에 바로 반영 */
+    return;
+  }
+  if(t.id === 'menu-name'){
+    const m = currentMenu(); if(!m) return;
+    m.name = t.value;
+    $('#res-menu-name').textContent = m.name || '이름 없음';
+    save(); renderMenuChips(); renderPrint();
+    return;
+  }
+  if(t.id === 'batch-qty'){
+    const m = currentMenu(); if(!m) return;
+    changeBatchQty(t.value);
+    $$('.quick-chips .chip').forEach(b => b.classList.toggle('on', num(b.dataset.n) === num(t.value)));
+    refreshItemRows(); syncDeliveryPrice(); save(); updateResults(); renderMenuChips(); renderPrint();
+    return;
+  }
+  if(t.id === 'menu-price'){
+    const m = currentMenu(); if(!m) return;
+    m.price = num(t.value);
+    if(m.dvPrice == null) syncDeliveryPrice();
+    save(); updateResults(); renderMenuChips(); renderPrint();
+    return;
+  }
+  if(t.id === 'margin-custom-input'){
+    const v = num(t.value);
+    if(v > 0 && v <= 95){
+      state.settings.marginTarget = v;
+      $$('#margin-chips .chip[data-m]').forEach(b => b.classList.toggle('on', num(b.dataset.m) === v));
+      const eb = $('#margin-edit-btn');
+      if(eb) eb.classList.toggle('on', ![60, 65, 70, 75].some(x => x === v));
+      save(); updateResults(); renderPrint();
+    }
+    return;
+  }
+  if(t.dataset.act === 'qty' || t.dataset.act === 'loss'){
+    const m = currentMenu(); if(!m) return;
+    const i = Number(t.dataset.i);
+    const it = m.items[i]; if(!it) return;
+    it[t.dataset.act] = num(t.value);
+    const mat = getMat(it.matId);
+    if(mat){
+      const r = calcItem(it, mat);
+      const row = t.closest('.mrow');
+      if(row){
+        const costEl = row.querySelector('.mcost');
+        if(costEl){
+          costEl.innerHTML = '<b>' + fmtW(r.cost) + '</b>' + (r.converted ? '<span class="conv">≈ ' + fmt2(r.baseQty) + unitLabel(r.base) + '</span>' : '');
+        }
+      }
+    }
+    updateSectionSums(); updateResults(); save(); renderPrint();
+    return;
+  }
+  if(t.dataset.act === 'search'){
+    matSearch = t.value;
+    renderMatChips();
+    return;
+  }
+  if(t.dataset.matField){
+    const mat = getMat(t.dataset.id); if(!mat) return;
+    const f = t.dataset.matField;
+    if(f === 'name'){ mat.name = t.value; }
+    else if(f === 'pqty'){ mat.pQty = num(t.value); }
+    else if(f === 'pprice'){ mat.pPrice = num(t.value); }
+    else if(f === 'density'){ mat.density = num(t.value) || 1; }
+    // 단가·의존 계산 갱신
+    const row = t.closest('.mat-row');
+    if(row && (f === 'pqty' || f === 'pprice' || f === 'density')){
+      const u = matUnitInfo(mat);
+      const up = row.querySelector('.unit-price');
+      if(up) up.innerHTML = fmt2(u.cost) + '원/' + unitLabel(u.base) + '<small>' + fmt(num(mat.pQty)) + unitLabel(mat.pUnit === 'ea' ? 'ea' : mat.pUnit) + ' ' + fmtW(mat.pPrice) + '</small>';
+    }
+    save(); updateResults(); renderMatChips(); renderEditorChipsOnly(); renderPrint();
+    return;
+  }
+  if(t.id === 'dv-price'){
+    const m = currentMenu(); if(!m) return;
+    const n = Math.max(0, num(m.batchQty));
+    m.dvPrice = n > 0 ? round2(num(t.value) / n) : num(t.value);   // 1개 기준값으로 보관
+    save(); updateDelivery();
+    return;
+  }
+  if(t.id === 'dv-broker' || t.id === 'dv-pay' || t.id === 'dv-fee'){
+    state.settings[t.id === 'dv-broker' ? 'broker' : t.id === 'dv-pay' ? 'pay' : 'fee'] = num(t.value);
+    $$('#fee-presets .chip').forEach(b => b.classList.remove('on'));
+    save(); updateDelivery();
+    return;
+  }
+  if(t.id === 'mat-pqty' || t.id === 'mat-pprice' || t.id === 'mat-density'){
+    if(t.id === 'mat-density') matDraft.density = num(t.value) || 1;
+    matPreviewFromDraft(); syncMatFormChips();
+    return;
+  }
+  if(t.dataset.bep){
+    const b = state.settings.bep;
+    b[t.dataset.bep] = num(t.value);
+    if(t.dataset.bep === 'days' && num(t.value) < 1) b.days = 1;
+    save(); updateBep();
+    return;
+  }
+  if(t.id === 'bep-avg-price'){ state.settings.bep.avgPrice = num(t.value); save(); updateBep(); return; }
+  if(t.id === 'bep-avg-rate'){ state.settings.bep.avgCostRate = num(t.value); save(); updateBep(); return; }
+});
+
+/* select 변경(재렌더 필요) */
+document.addEventListener('change', function(e){
+  const t = e.target;
+  if(t.dataset.act === 'cat-name'){
+    const c = state.categories.find(x => x.id === t.dataset.id);
+    if(!c) return;
+    if(!setCategoryName(t.dataset.id, t.value, true)) t.value = c.name;   /* 빈 이름·중복은 되돌림 */
+    return;
+  }
+  if(t.id === 'margin-custom-input'){
+    // 1~95% 밖의 값은 보기 좋게 다듬는다
+    let v = Math.round(num(t.value));
+    if(!(v > 0)) v = 1;
+    if(v > 95) v = 95;
+    state.settings.marginTarget = v;
+    t.value = v;
+    save(); updateResults(); renderPrint();
+    return;
+  }
+  if(t.dataset.matField === 'punit'){
+    const mat = getMat(t.dataset.id); if(!mat) return;
+    mat.pUnit = UNIT_MAP[t.value] ? t.value : mat.pUnit;
+    save(); renderMaterials(); renderEditor(); updateResults(); renderPrint();
+  }
+});
+
+$('#mat-form').addEventListener('submit', addMaterialFromForm);
+$('#restore-file').addEventListener('change', function(e){
+  const f = e.target.files && e.target.files[0];
+  if(f) restoreJSON(f);
+  e.target.value = '';
+});
+
+/* 확인 모달 — 확인/추가 선택지/취소/바깥 누르기/Esc */
+$('#ask-ok').addEventListener('click', function(){ closeAsk(true); });
+$('#ask-extra').addEventListener('click', function(){ closeAsk(true, true); });
+$('#ask-cancel').addEventListener('click', function(){ closeAsk(false); });
+$('#ask-back').addEventListener('click', function(e){ if(e.target === this) closeAsk(false); });
+
+/* 분류 관리 모달 — 닫기·바깥 누르기·Esc */
+$('#cat-back').addEventListener('click', function(e){ if(e.target === this) closeCatManager(); });
+document.addEventListener('keydown', function(e){
+  if(e.key === 'Escape'){
+    if(catPendingDelete){ catPendingDelete = null; renderCatManager(); return; }
+    if(catIconOpen){ catIconOpen = null; renderCatManager(); return; }
+    if(catIsOpen()){ closeCatManager(); return; }
+    if(askIsOpen()) closeAsk(false);
+    return;
+  }
+  if(e.key === 'Enter' && e.target){
+    if(e.target.id === 'cat-new-name'){ e.preventDefault(); addCategory(); return; }
+    if(e.target.dataset && e.target.dataset.act === 'cat-name'){ e.target.blur(); }
+  }
+});
+
+function deleteMaterial(id){
+  const mat = getMat(id);
+  if(!mat) return;
+  const usedBy = state.menus.filter(m => (m.items || []).some(it => it.matId === id));
+  let msg = '‘' + mat.name + '’을(를) 삭제할까요?';
+  if(usedBy.length){
+    msg = '‘' + mat.name + '’은(는) ' + usedBy.map(m => '‘' + (m.name || '이름 없음') + '’').join(', ')
+      + ' 메뉴에서 사용 중입니다.\n삭제하면 그 메뉴의 재료에서도 빠집니다. 계속할까요?';
+  }
+  askConfirm({title:'재료 삭제', message: msg, okText:'삭제', danger:true}, function(){
+    if(!getMat(id)) return;
+    state.materials = state.materials.filter(m => m.id !== id);
+    state.menus.forEach(m => { m.items = (m.items || []).filter(it => it.matId !== id); });
+    save();
+    renderMaterials(); renderEditor(); updateResults(); renderPrint(); updateBep();
+    toast(usedBy.length ? '재료를 삭제하고 사용 중인 메뉴에서도 뺐습니다.' : '재료를 삭제했습니다.');
+  });
+}
+
+/* 재료 이름/단가 수정 시 편집기의 칩만 갱신(입력 포커스 유지) */
+function renderEditorChipsOnly(){
+  const box = $('#mat-chips');
+  if(!box) return;
+  const m = currentMenu();
+  if(!m){ return; }
+  // 이미 그려진 칩의 이름·단가만 다시 씀
+  $$('#mat-chips .mat-chip').forEach(btn => {
+    const mt = getMat(btn.dataset.id);
+    if(!mt) return;
+    const u = matUnitInfo(mt);
+    const on = (m.items || []).some(it => it.matId === mt.id);
+    btn.classList.toggle('added', on);
+    const nameEl = btn.querySelector('span:first-child');
+    if(nameEl) nameEl.innerHTML = (on ? ico('check', 'ico-sm') : ico('plus', 'ico-sm')) + ' ' + esc(mt.name);
+    const unitEl = btn.querySelector('.mc-unit');
+    if(unitEl) unitEl.textContent = fmt2(u.cost) + '원/' + unitLabel(u.base);
+  });
+}
+
+/* =========================================================
+   12. 전체 렌더 / 시작
+   ========================================================= */
+function renderAll(){
+  renderCatTabs(); renderMenuChips(); renderEditor(); updateResults();
+  syncDeliveryInputs(); syncVatChips(); updateDelivery();
+  renderMaterials(); renderMatFilter(); syncMatFormChips(); matPreviewFromDraft();
+  renderBepChips(); syncBepInputs(); updateBep();
+  renderPrint();
+  syncSampleBar();
+}
+
+function init(){
+  renderAll();
+  const hash = (location.hash || '').replace('#', '');
+  if(['calc','mat','bep','print'].indexOf(hash) >= 0) switchTab(hash);
+}
+init();
+})();
+</script>
+</body>
+</html>
