@@ -2855,6 +2855,8 @@ window.__REPAIR_DEMO_PIN__ = "1234";
       cancel.textContent = opts.cancelText || '취소';
       ov.classList.remove('hidden');
       document.body.classList.add('ask-open');
+      /* 앞 동작의 토스트가 팝업 글자를 가리지 않게 지운다 */
+      var tt = $('#toast'); if (tt) { tt.classList.remove('on'); tt.textContent = ''; }
 
       function finish(val) {
         if (!askOpenNow) return;
