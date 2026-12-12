@@ -732,7 +732,7 @@ body.is-demo::after{content:'[체험용 DEMO]';position:fixed;right:12px;bottom:
 
 /* ========== 인쇄 ========== */
 @media print{
-  @page{size:A4;margin:12mm}
+  @page{size:A4;margin:10mm 12mm 9mm 20mm}
   body{background:#fff;font-size:11pt}
   .app-header,.tabbar,.app-footer,.toast,#toast,.sample-bar{display:none !important}
   .panel{display:none !important;animation:none}
@@ -1321,6 +1321,7 @@ body.is-demo::after{content:'[체험용 DEMO]';position:fixed;right:12px;bottom:
 
 <footer class="app-footer">
   데이터는 이 브라우저에 저장됩니다 · 구글 시트를 연결하면 폰·PC·직원이 함께 씁니다 · 레시피 원가 계산기
+  <br><span style="opacity:.85">© 2026 일마. 무단 복제·재판매·양도 금지.</span>
 </footer>
 
 <div class="toast" id="toast" hidden></div>
@@ -2236,8 +2237,8 @@ function matUnitInfo(m){
 /* 레시피 한 줄 계산 — 액체는 비중으로 g↔ml 환산 */
 function calcItem(it, mat){
   const u = matUnitInfo(mat);
-  const qty = num(it.qty);
-  const loss = num(it.loss);
+  const qty = Math.max(0, num(it.qty));
+  const loss = Math.max(0, num(it.loss));
   let unit = u.base;
   if(u.base !== 'ea'){
     if(it.unit === 'g' || it.unit === 'ml') unit = it.unit;
@@ -2805,14 +2806,16 @@ function updateResults(){
     return;
   }
   const c = calcMenu(m);
+  /* 1회 생산 수량이 0·빈칸이면 1개 원가를 나눌 수 없다 — 0원으로 조용히 보여 주지 않고 '수량 미입력'으로 알린다 */
+  const noQty = !(c.batchQty > 0);
   $('#res-menu-name').textContent = m.name || '이름 없음';
-  $('#res-unit-cost').textContent = fmtW(c.unitCost);
+  $('#res-unit-cost').textContent = noQty ? (c.batchCost > 0 ? '수량 미입력' : '—') : fmtW(c.unitCost);
   const rateEl = $('#res-cost-rate');
-  rateEl.textContent = c.price > 0 ? pct(c.costRate) : '—';
-  rateEl.dataset.level = c.price <= 0 ? 'mid' : (c.costRate < 30 ? 'ok' : c.costRate < 40 ? 'mid' : c.costRate < 50 ? 'warn' : 'bad');
-  $('#res-unit-margin').textContent = fmtW(c.unitMargin);
-  $('#res-unit-margin').dataset.level = c.unitMargin < 0 ? 'bad' : '';
-  $('#res-batch-qty').textContent = fmt(c.batchQty) + (m.unit || '개');
+  rateEl.textContent = (noQty || c.price <= 0) ? '—' : pct(c.costRate);
+  rateEl.dataset.level = (noQty || c.price <= 0) ? 'mid' : (c.costRate < 30 ? 'ok' : c.costRate < 40 ? 'mid' : c.costRate < 50 ? 'warn' : 'bad');
+  $('#res-unit-margin').textContent = noQty ? '—' : fmtW(c.unitMargin);
+  $('#res-unit-margin').dataset.level = (!noQty && c.unitMargin < 0) ? 'bad' : '';
+  $('#res-batch-qty').textContent = noQty ? '0' + (m.unit || '개') + ' (미입력)' : fmt(c.batchQty) + (m.unit || '개');
   $('#res-batch-cost').textContent = fmtW(c.batchCost);
   $('#res-batch-margin').textContent = fmtW(c.batchMargin);
 
@@ -2825,7 +2828,10 @@ function updateResults(){
   if(customInp && customInp !== document.activeElement) customInp.value = target;
   const rec = recommendPrice(c.unitCost, target);
   $('#rec-price').textContent = c.unitCost > 0 ? fmtW(rec) : '—';
-  if(c.unitCost > 0){
+  if(noQty){
+    $('#rec-hint').textContent = '1회 생산 수량을 1 이상 넣어 주세요 — 지금은 0' + (m.unit || '개')
+      + '이라 1개 원가·마진을 계산할 수 없습니다.';
+  }else if(c.unitCost > 0){
     const exact = c.unitCost / (1 - clamp(target, 0, 95) / 100);
     $('#rec-hint').textContent = '원가 ' + fmtW(c.unitCost) + ' · 목표 ' + target + '% → 최소 ' + fmtW(Math.ceil(exact - 1e-6)) + ' (100원 올림)';
   }else{
@@ -3657,6 +3663,14 @@ document.addEventListener('input', function(e){
     const m = currentMenu(); if(!m) return;
     const i = Number(t.dataset.i);
     const it = m.items[i]; if(!it) return;
+    /* 음수는 받지 않는다 — 원가가 음수로 나와 계산이 뒤집히는 것을 막는다 */
+    if(num(t.value) < 0){
+      it[t.dataset.act] = 0;
+      t.value = '0';
+      toast(t.dataset.act === 'qty' ? '재료 수량은 0보다 작을 수 없습니다' : '손실률은 0보다 작을 수 없습니다');
+      updateSectionSums(); updateResults(); save(); renderPrint();
+      return;
+    }
     it[t.dataset.act] = num(t.value);
     const mat = getMat(it.matId);
     if(mat){
