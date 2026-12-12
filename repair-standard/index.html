@@ -132,6 +132,29 @@ h1,h2,h3,p{margin:0}
 .ab-badges .badge.danger::before{background:#F87171}
 .ab-badges .badge.local::before{background:#93A4BA}
 
+/* 상단 바 저장 시각 — 점 + 시각 알약 (v2.6.2)
+   노란 점 '저장 중…' → 초록 점 '저장 15:32:11' → 파랑 점 '동기화 15:30' → 빨강 점 '저장 실패' */
+.syncclock{
+  display:inline-flex;align-items:center;gap:5px;background:rgba(255,255,255,.085);
+  border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:3px 9px;
+  font-size:10.5px;font-weight:800;color:#DDE6F1;letter-spacing:-.01em;
+  font-variant-numeric:tabular-nums;white-space:nowrap;
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+}
+.syncclock[hidden]{display:none !important}
+.syncclock .dot{width:6px;height:6px;border-radius:50%;flex:0 0 auto;background:#60A5FA;
+  box-shadow:0 0 0 2px rgba(96,165,250,.18)}
+.syncclock.saved{color:#D8F7E7}
+.syncclock.saved .dot{background:#34D399;box-shadow:0 0 0 2px rgba(52,211,153,.2)}
+.syncclock.synced{color:#BFEFF9}
+.syncclock.synced .dot{background:#22D3EE;box-shadow:0 0 0 2px rgba(34,211,238,.2)}
+.syncclock.wait{color:#F7D794}
+.syncclock.wait .dot{background:#FBBF24;box-shadow:0 0 0 2px rgba(251,191,36,.2);animation:scPulse 1s ease-in-out infinite}
+.syncclock.err{color:#FECACA;border-color:rgba(248,113,113,.45);background:rgba(185,28,28,.24)}
+.syncclock.err .dot{background:#F87171;box-shadow:0 0 0 2px rgba(248,113,113,.22)}
+@keyframes scPulse{0%,100%{opacity:1}50%{opacity:.3}}
+@media(max-width:430px){ .syncclock{padding:2.5px 8px;font-size:10px;gap:4px} }
+
 /* ---------------- 버튼 ---------------- */
 .btn{
   display:inline-flex;align-items:center;justify-content:center;gap:6px;
@@ -916,7 +939,10 @@ a.telbtn{text-decoration:none;display:inline-flex;align-items:center;min-height:
       </div>
       <div class="ab-badges">
         <span class="badge local" id="syncBadge">기기 저장</span>
-        <span class="badge ok" id="saveBadge">저장됨</span>
+        <!-- v2.6.2 — 마지막 저장 시각 (저장을 한 번 하면 켜진다) -->
+        <span class="syncclock" id="saveBadge" hidden title="마지막으로 저장한 시각">
+          <span class="dot" aria-hidden="true"></span><span id="saveBadgeText">저장 —</span>
+        </span>
         <span class="badge warn hidden" id="offBadge">오프라인</span>
       </div>
     </div>
@@ -2070,6 +2096,8 @@ window.__REPAIR_DEMO_PIN__ = "1234";
   var NO_LOCK = !!window.__REPAIR_NO_LOCK__;
   /* 미리보기·테스트는 저장 이름을 따로 쓴다 — 실제 기록과 절대 섞이지 않게 */
   var LS_DB = DEMO ? 'repair_tpl_demo_standard_v1' : 'repair_tpl_v1';
+  /* 마지막 저장 시각 (v2.6.2) — 기록은 담지 않고 시각만 남긴다 */
+  var LSCLOCK_KEY = DEMO ? 'repair_tpl_demo_standard_lastclock' : 'repair_tpl_lastclock';
   var SS_SESSION = DEMO ? 'repair_tpl_demo_standard_session_ss' : 'repair_tpl_session_ss';
   var LS_SESSION = DEMO ? 'repair_tpl_demo_standard_session' : 'repair_tpl_session';
   var DEMO_PIN = window.__REPAIR_DEMO_PIN__ || '';   /* 확인용 파일에서만 주입된다(배포용에는 PIN 없음) */
@@ -2923,10 +2951,65 @@ window.__REPAIR_DEMO_PIN__ = "1234";
   }
   function flashSave(kind) {
     var b = $('#saveBadge'); if (!b) return;
-    if (kind === 'space') { b.className = 'badge danger'; b.textContent = '저장 실패'; return; }
-    b.className = 'badge ok'; b.textContent = '저장됨';
+    /* 기기 저장 공간이 꽉 찼을 때는 빨간 점으로 표시한다 (v2.6.2) */
+    if (kind === 'space') { setSyncClock('error', Date.now(), '이 기기 저장 공간이 부족합니다'); return; }
+    /* 시트를 쓰는 중이면 배지는 시트 결과(api)가 맡는다 — 여기서는 기기 저장만 알린다 */
+    if (!syncReady()) setSyncClock('saved', Date.now());
     b.style.transform = 'scale(1.06)';
     setTimeout(function () { b.style.transform = ''; }, 220);
+  }
+
+  /* ------------------------------------------------------------ 저장 시각 배지 (v2.6.2)
+     상단에 '마지막으로 저장한 시각'을 점과 함께 보여 준다.
+       · 저장을 시작하면  노란 점 · '저장 중…'
+       · 저장이 끝나면    초록 점 · '저장 15:32:11'
+       · 시트에서 자료를 받으면 파랑 점 · '동기화 15:30' (팀공유형)
+       · 저장하지 못하면  빨강 점 · '저장 실패' (사유는 마우스를 올리면 보인다)
+     마지막 시각만 이 기기에 남겨 새로고침해도 보인다 — 기록 내용은 담지 않는다. */
+  function clockText(ts, withSec) {
+    var d = new Date(ts || Date.now());
+    if (isNaN(d.getTime())) return '';
+    var p = function (n) { return (n < 10 ? '0' : '') + n; };
+    return p(d.getHours()) + ':' + p(d.getMinutes()) + (withSec ? ':' + p(d.getSeconds()) : '');
+  }
+  function setSyncClock(kind, at, detail) {
+    var el = $('#saveBadge'), tx = $('#saveBadgeText');
+    if (!el || !tx) return;
+    el.hidden = false;
+    el.classList.remove('saved', 'synced', 'wait', 'err');
+    var t = at || Date.now();
+    if (kind === 'saving') {
+      el.classList.add('wait');
+      tx.textContent = '저장 중…';
+      el.title = '저장하는 중입니다.';
+      return;
+    }
+    if (kind === 'error') {
+      el.classList.add('err');
+      tx.textContent = '저장 실패';
+      el.title = (detail ? detail + ' — ' : '') + '저장하지 못했습니다. 잠시 뒤 다시 [저장]을 눌러 주세요.';
+      return;
+    }
+    var when = new Date(t);
+    var full = isNaN(when.getTime()) ? '' : when.toLocaleString('ko-KR',
+      { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit', second: '2-digit' });
+    if (kind === 'saved') {
+      el.classList.add('saved');
+      tx.textContent = '저장 ' + clockText(t, true);
+      el.title = (syncReady() ? '마지막으로 구글 시트에 저장한 시각 — ' : '마지막으로 이 기기에 저장한 시각 — ') + full;
+    } else {
+      el.classList.add('synced');
+      tx.textContent = '동기화 ' + clockText(t, false);
+      el.title = '마지막으로 구글 시트에서 자료를 받아 온 시각 — ' + full;
+    }
+    try { localStorage.setItem(LSCLOCK_KEY, JSON.stringify({ kind: kind === 'saved' ? 'saved' : 'synced', at: t })); } catch (e) { /* 무시 */ }
+  }
+  /* 새로고침 직후 — 지난번 저장 시각을 먼저 보여 준다 */
+  function restoreSyncClock() {
+    try {
+      var v = JSON.parse(localStorage.getItem(LSCLOCK_KEY) || 'null');
+      if (v && v.at) setSyncClock(v.kind === 'saved' ? 'saved' : 'synced', v.at);
+    } catch (e) { /* 무시 */ }
   }
   function updateBadges() {
     if (!$('#saveBadge')) return;
@@ -4855,6 +4938,7 @@ window.__REPAIR_DEMO_PIN__ = "1234";
     if (!ok) return;
     DB.records = DB.records.filter(function (x) { return x.id !== r.id; });
     persist();
+    if (!syncReady()) setSyncClock('saved', Date.now());   /* 지운 것도 기기에는 저장한 것 (v2.6.2) */
     $('#detailOv').classList.add('hidden');
     toast('기록을 지웠습니다');
     refreshAll();
@@ -6056,6 +6140,7 @@ window.__REPAIR_DEMO_PIN__ = "1234";
     if (!form) form = newForm();
     applyBranding();
     fillForm();
+    restoreSyncClock();          /* 새로고침해도 지난번 저장 시각이 먼저 보이게 (v2.6.2) */
     updateBadges();
     updateAppInfo();
     setTab(tab);
@@ -6818,6 +6903,14 @@ window.__REPAIR_DEMO_PIN__ = "1234";
     buildXls: function (id) {
       var r = DB.records.filter(function (x) { return x.id === id; })[0];
       return r ? buildXls(r) : '';
+    },
+    /* 🕒 상단 저장 시각 배지 (v2.6.2 · 검증용 핸들) */
+    clock: {
+      text: function () {
+        var el = $('#saveBadge'), tx = $('#saveBadgeText');
+        return el ? { hidden: !!el.hidden, cls: el.className, text: tx ? tx.textContent : '', title: el.title } : null;
+      },
+      set: setSyncClock, restore: restoreSyncClock
     },
     flushSave: persist
   };
